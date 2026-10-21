@@ -173,3 +173,15 @@
 .animate-scroll-dot {
   animation: scroll-dot 1.5s ease-in-out infinite;
 }
+
+/* ─── Infinite Skills Marquee ─── */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
