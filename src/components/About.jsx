@@ -4,7 +4,7 @@ const personalData = {
   description2:
     "Beyond coding, I believe in continuous learning and staying updated with the latest industry trends. I enjoy solving complex problems and turning ideas into reality through clean, efficient code. When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.",
   details: [
-    { label: "Name", value: "Abu Said" },
+    { label: "Name", value: "Yigermal Adinew" },
     { label: "Phone", value: "+1 234 567 890" },
     { label: "Email", value: "abusaid@example.com" },
     { label: "Address", value: "Dhaka, Bangladesh" },
@@ -70,7 +70,7 @@ export default function About() {
                       </span>
                       <div>
                         <p className="text-base font-semibold text-white">
-                          Abu Said
+                          Yigermal Adinew
                         </p>
                         <p className="text-xs text-[#16f2b3]">
                           @developer

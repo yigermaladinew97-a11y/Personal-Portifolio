@@ -99,7 +99,7 @@ export default function Education() {
             <h3 className="font-display text-lg font-semibold text-white flex items-center gap-2">
               <span className="text-[#16f2b3]">{"<"}</span>
               Academic Degrees
-              <span className="text-[#16f2b3]{">"}</span>
+              <span className="text-[#16f2b3]">{">"}</span>
             </h3>
 
             {educationList.map((edu) => (
@@ -160,7 +160,7 @@ export default function Education() {
             <h3 className="font-display text-lg font-semibold text-white flex items-center gap-2">
               <span className="text-[#b249f8]">{"<"}</span>
               Certifications & Badges
-              <span className="text-[#b249f8]{">"}</span>
+              <span className="text-[#b249f8]">{">"}</span>
             </h3>
 
             <div className="space-y-4">

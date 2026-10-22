@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import portrait from "../assets/yigermal-adinew.jpg";
 
 const socialLinks = [
   {
@@ -100,7 +101,7 @@ export default function Hero() {
           </h3>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-[3.5rem] lg:text-6xl">
             <span className="bg-gradient-to-r from-[#16f2b3] via-[#b249f8] to-[#ff6b6b] bg-clip-text text-transparent">
-              ABU SAID
+              YIGERMAL ADINEW
             </span>
           </h1>
 
@@ -178,77 +179,24 @@ export default function Hero() {
 
         {/* ─── Right Column: Code Editor Card ─── */}
         <div className="flex items-center justify-center">
-          <div className="relative w-full max-w-lg">
-            {/* Glow behind the card */}
-            <div className="absolute -inset-4 rounded-2xl bg-gradient-to-r from-[#16f2b3]/20 via-[#b249f8]/20 to-[#ff6b6b]/20 opacity-60 blur-2xl" />
-
-            {/* The code editor */}
-            <div className="gradient-border relative rounded-xl">
-              <div className="rounded-xl bg-[#0a0d1a]">
-                {/* Title bar */}
-                <div className="flex items-center justify-between border-b border-white/5 px-4 py-3">
-                  <div className="flex items-center gap-2">
-                    <span className="size-3 rounded-full bg-[#ff5f57]" />
-                    <span className="size-3 rounded-full bg-[#febc2e]" />
-                    <span className="size-3 rounded-full bg-[#28c840]" />
-                  </div>
-                  <span className="font-mono text-xs text-[#8892b0]">
-                    developer.js
+          <div className="relative mx-auto w-full max-w-md py-6 sm:py-10">
+            <div className="absolute inset-8 rounded-[2rem] bg-gradient-to-br from-[#16f2b3]/30 via-[#b249f8]/30 to-[#ff6b6b]/30 blur-3xl" />
+            <div className="relative rounded-[2rem] bg-gradient-to-br from-[#16f2b3] via-[#b249f8] to-[#ff6b6b] p-[1px] shadow-[0_24px_90px_rgba(178,73,248,0.2)] transition-transform duration-300 ease-out hover:scale-[1.03] motion-reduce:transition-none">
+              <div className="relative overflow-hidden rounded-[calc(2rem-1px)] bg-[#0a0d1a] p-2">
+                <img src={portrait} alt="Yigermal Adinew" className="aspect-[4/5] w-full rounded-[1.6rem] object-cover object-[center_35%]" />
+                <div className="absolute inset-x-2 bottom-2 rounded-b-[1.6rem] bg-gradient-to-t from-[#080b16]/95 via-[#080b16]/55 to-transparent px-6 pb-6 pt-24 sm:px-8 sm:pb-8">
+                  <span className="mb-2 inline-flex items-center gap-2 rounded-full border border-[#16f2b3]/30 bg-[#0d1224]/70 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[#16f2b3] backdrop-blur-sm">
+                    <span className="size-1.5 rounded-full bg-[#16f2b3] shadow-[0_0_10px_#16f2b3]" />
+                    Developer · Creator
                   </span>
-                  <div className="flex gap-1">
-                    <span className="size-1 rounded-full bg-[#8892b0]/50" />
-                    <span className="size-1 rounded-full bg-[#8892b0]/50" />
-                    <span className="size-1 rounded-full bg-[#8892b0]/50" />
-                  </div>
-                </div>
-
-                {/* Code content */}
-                <div className="p-5 font-mono text-[13px] leading-7 sm:text-sm sm:leading-8">
-                  <Line n={1}>
-                    <Keyword>const</Keyword> <Var>developer</Var>{" "}
-                    <Op>=</Op> <Brace>{"{"}</Brace>
-                  </Line>
-                  <Line n={2}>
-                    {"  "}name: <Str>"Abu Said"</Str>,
-                  </Line>
-                  <Line n={3}>
-                    {"  "}role: <Str>"Full-Stack Developer"</Str>,
-                  </Line>
-                  <Line n={4}>
-                    {"  "}skills: <Brace>[</Brace>
-                    <Str>"React"</Str>, <Str>"Node.js"</Str>,
-                  </Line>
-                  <Line n={5}>
-                    {"          "}<Str>"TypeScript"</Str>, <Str>"Python"</Str>
-                    <Brace>]</Brace>,
-                  </Line>
-                  <Line n={6}>
-                    {"  "}passion: <Str>"Building digital"</Str>
-                  </Line>
-                  <Line n={7}>
-                    {"           "}<Op>+</Op> <Str>" experiences"</Str>,
-                  </Line>
-                  <Line n={8}>
-                    {"  "}hardWorker: <Bool>true</Bool>,
-                  </Line>
-                  <Line n={9}>
-                    {"  "}problemSolver: <Bool>true</Bool>,
-                  </Line>
-                  <Line n={10}>
-                    {"  "}hireable: <Func>function</Func>
-                    <Brace>()</Brace> <Brace>{"{"}</Brace>
-                  </Line>
-                  <Line n={11}>
-                    {"    "}<Keyword>return</Keyword> <Bool>true</Bool>;
-                  </Line>
-                  <Line n={12}>
-                    {"  "}<Brace>{"}"}</Brace>,
-                  </Line>
-                  <Line n={13}>
-                    <Brace>{"}"}</Brace>;
-                  </Line>
+                  <p className="font-display text-2xl font-semibold tracking-tight text-white sm:text-3xl">Yigermal Adinew</p>
+                  <p className="mt-1 font-mono text-xs text-white/65 sm:text-sm">Building thoughtful digital experiences</p>
                 </div>
               </div>
+            </div>
+            <div className="absolute -right-2 top-6 rounded-2xl border border-white/10 bg-[#11172b]/90 px-4 py-3 shadow-xl backdrop-blur-md sm:-right-6 sm:top-12">
+              <p className="font-mono text-[10px] uppercase tracking-widest text-[#8892b0]">Currently</p>
+              <p className="mt-1 text-sm font-medium text-white">Creating for the web</p>
             </div>
           </div>
         </div>
