@@ -4,8 +4,8 @@ import { SectionHeader } from "./About";
 const contactDetails = [
   {
     label: "Email Address",
-    value: "abusaid@example.com",
-    href: "mailto:abusaid@example.com",
+    value: "yigermaladinew97@gmail.com",
+    href: "mailto:yigermaladinew97@gmail.com",
     icon: (
       <svg className="size-5 text-[#16f2b3]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -14,8 +14,8 @@ const contactDetails = [
   },
   {
     label: "Phone / WhatsApp",
-    value: "+1 (234) 567-890",
-    href: "tel:+1234567890",
+    value: "+251 900518670",
+    href: "tel:+251900518670",
     icon: (
       <svg className="size-5 text-[#b249f8]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -24,7 +24,7 @@ const contactDetails = [
   },
   {
     label: "Current Location",
-    value: "Dhaka, Bangladesh (Open to Relocation & Remote)",
+    value: "Arbaminch, Ethiopia",
     href: null,
     icon: (
       <svg className="size-5 text-[#ff6b6b]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -91,7 +91,7 @@ export default function Contact() {
       });
       const subject = encodeURIComponent(`Portfolio Inquiry from ${formData.name}`);
       const body = encodeURIComponent(`From: ${formData.name} (${formData.email})\n\nMessage:\n${formData.message}`);
-      window.location.href = `mailto:abusaid@example.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:yigermaladinew97@gmail.com?subject=${subject}&body=${body}`;
     }, 600);
   };
 

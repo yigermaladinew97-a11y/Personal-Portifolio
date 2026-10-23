@@ -5,17 +5,17 @@ const personalData = {
     "Beyond coding, I believe in continuous learning and staying updated with the latest industry trends. I enjoy solving complex problems and turning ideas into reality through clean, efficient code. When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.",
   details: [
     { label: "Name", value: "Yigermal Adinew" },
-    { label: "Phone", value: "+1 234 567 890" },
-    { label: "Email", value: "abusaid@example.com" },
-    { label: "Address", value: "Dhaka, Bangladesh" },
-    { label: "Nationality", value: "Bangladeshi" },
+    { label: "Phone", value: "+251 900518670" },
+    { label: "Email", value: "yigermaladinew97@gmail.com" },
+    { label: "Address", value: "Arbaminch, Ethiopia" },
+    { label: "Nationality", value: "Ethiopian" },
     { label: "Freelance", value: "Available", highlight: true },
   ],
   stats: [
-    { number: "5+", label: "Years Experience" },
-    { number: "50+", label: "Projects Completed" },
-    { number: "30+", label: "Happy Clients" },
-    { number: "10+", label: "Awards Won" },
+    { number: "7+", unit: "month", label: "Experience" },
+    { number: "5", label: "Projects Completed" },
+    { number: "2", label: "Happy Clients" },
+    { number: "0", label: "Awards Won" },
   ],
 };
 
@@ -103,9 +103,9 @@ export default function About() {
                     {/* Mini skill bars */}
                     <div className="space-y-3">
                       {[
-                        { name: "Frontend", pct: 95 },
-                        { name: "Backend", pct: 85 },
-                        { name: "DevOps", pct: 70 },
+                        { name: "Frontend", pct: 60 },
+                        { name: "Backend", pct: 20 },
+                        { name: "DevOps", pct: 5 },
                       ].map((skill) => (
                         <div key={skill.name}>
                           <div className="mb-1 flex justify-between text-xs">
@@ -153,8 +153,13 @@ export default function About() {
                   key={stat.label}
                   className="glass-card group rounded-xl p-4 text-center transition-all duration-300 hover:-translate-y-1"
                 >
-                  <p className="font-display text-2xl font-bold text-[#16f2b3] sm:text-3xl">
-                    {stat.number}
+                  <p className="flex min-h-9 flex-col items-center justify-center gap-1 font-display font-bold leading-none text-[#16f2b3]">
+                    <span className="text-2xl sm:text-3xl">{stat.number}</span>
+                    {stat.unit && (
+                      <span className="font-sans text-[11px] font-normal leading-tight text-[#8892b0]">
+                        {stat.unit}
+                      </span>
+                    )}
                   </p>
                   <p className="mt-1 text-[11px] leading-tight text-[#8892b0]">
                     {stat.label}

@@ -110,7 +110,7 @@ export default function Experience() {
                       <div className="flex justify-between rounded-lg border border-[#16f2b3]/20 bg-[#16f2b3]/5 p-4 font-mono text-xs text-[#d3d8e8]">
                         <div>
                           <p className="text-[#8892b0]">Total Experience</p>
-                          <p className="text-base font-bold text-[#16f2b3]">5+ Years</p>
+                          <p className="text-base font-bold text-[#16f2b3]">7 Months</p>
                         </div>
                         <div className="border-l border-white/10 pl-4">
                           <p className="text-[#8892b0]">Specialty</p>
