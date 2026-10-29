@@ -97,7 +97,7 @@ export default function Hero() {
           </div>
 
           <h3 className="font-mono text-lg text-[#d3d8e8] md:text-xl">
-            Hello, I'm
+            Hey, I'm
           </h3>
           <h1 className="mt-2 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-[3.5rem] lg:text-6xl">
             <span className="bg-gradient-to-r from-[#16f2b3] via-[#b249f8] to-[#ff6b6b] bg-clip-text text-transparent">
