@@ -166,6 +166,19 @@ const skillsData = [
       </svg>
     ),
   },
+  {
+    name: "TG Bot Development",
+    category: ["backend", "tools"],
+    icon: (
+      <svg className="size-8" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="11" fill="#229ED9" />
+        <path
+          d="M17.5 7.2L5.4 11.9c-.83.33-.82.8-.15 1.01l3.1 0.97 7.18-4.53c.34-.21.65-.1.39.13l-5.82 5.25-.22 3.22c.32 0 .46-.15.64-.32l1.53-1.49 3.18 2.35c.59.32 1.01.16 1.16-.54l2.09-9.84c.21-.86-.33-1.25-.86-1.01z"
+          fill="#FFFFFF"
+        />
+      </svg>
+    ),
+  },
 ];
 
 const categories = [
@@ -182,7 +195,11 @@ export default function Skills() {
   const filteredSkills =
     activeCategory === "all"
       ? skillsData
-      : skillsData.filter((skill) => skill.category === activeCategory);
+      : skillsData.filter((skill) =>
+          Array.isArray(skill.category)
+            ? skill.category.includes(activeCategory)
+            : skill.category === activeCategory
+        );
 
   return (
     <section id="skills" className="relative py-20 md:py-28">
@@ -235,11 +252,11 @@ export default function Skills() {
         </div>
 
         {/* ─── Interactive Skills Grid ─── */}
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8">
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
           {filteredSkills.map((skill) => (
             <div
               key={skill.name}
-              className="group relative flex flex-col items-center justify-center gap-3 rounded-xl border border-white/5 bg-[#101426]/70 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-2 hover:border-[#16f2b3]/50 hover:bg-[#101426] hover:shadow-[0_10px_25px_rgba(22,242,179,0.1)]"
+              className="group relative flex min-h-[125px] flex-col items-center justify-center gap-3 rounded-xl border border-white/5 bg-[#101426]/70 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-2 hover:border-[#16f2b3]/50 hover:bg-[#101426] hover:shadow-[0_10px_25px_rgba(22,242,179,0.1)]"
             >
               {/* Glowing dot on top-right */}
               <span className="absolute right-2 top-2 size-1.5 rounded-full bg-[#16f2b3]/0 transition-all duration-300 group-hover:bg-[#16f2b3] group-hover:shadow-[0_0_8px_#16f2b3]" />

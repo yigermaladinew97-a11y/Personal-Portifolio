@@ -42,6 +42,7 @@ const socialLinks = [
 
 const roles = [
   "Full-Stack Developer",
+  "TG Bot Developer",
   "Frontend Specialist",
   "React Developer",
   "UI/UX Enthusiast",
