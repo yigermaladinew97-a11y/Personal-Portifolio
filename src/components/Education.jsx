@@ -52,11 +52,11 @@ const educationList = [
 
 const certifications = [
   {
-    title: "AWS Certified Solutions Architect",
-    issuer: "Amazon Web Services",
+    title: "EthioCoders - Web Programming",
+    issuer: "5 Million Ethiopian Coders Initiative (Ethiopia)",
     year: "2024",
-    link: "#",
-    idCode: "AWS-SAA-83921",
+    link: "https://ethiocoders.et",
+    idCode: "ETH-CODERS-2024",
   },
   {
     title: "Meta Front-End Developer Specialization",
@@ -188,12 +188,17 @@ export default function Education() {
                   </div>
 
                   <div className="mt-3 flex items-center justify-end">
-                    <span className="inline-flex items-center gap-1 font-mono text-xs text-[#b249f8] group-hover:text-[#16f2b3] transition-colors">
+                    <a
+                      href={cert.link}
+                      target={cert.link !== "#" ? "_blank" : undefined}
+                      rel={cert.link !== "#" ? "noopener noreferrer" : undefined}
+                      className="inline-flex items-center gap-1 font-mono text-xs text-[#b249f8] group-hover:text-[#16f2b3] transition-colors"
+                    >
                       Verify Credential
                       <svg className="size-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                       </svg>
-                    </span>
+                    </a>
                   </div>
                 </div>
               ))}
