@@ -3,47 +3,36 @@ import { SectionHeader } from "./About";
 const experiences = [
   {
     id: 1,
-    title: "Senior Full-Stack Developer",
-    company: "TechNova Solutions",
-    location: "Remote / New York",
-    duration: "Jan 2024 - Present",
-    type: "Full-Time",
+    title: "Freelance Web & Bot Developer",
+    company: "Self-Employed",
+    location: "Remote / Ethiopia",
+    duration: "2024 - Present",
+    type: "Freelance",
     description:
-      "Led the core product team building high-concurrency microservices and client-facing web applications. Improved page load times by 42% through code-splitting and Redis caching.",
-    skills: ["React", "Next.js", "Node.js", "TypeScript", "PostgreSQL", "Docker"],
+      "Designing and developing responsive client web applications and automated Telegram bots. Building interactive user interfaces using React and Tailwind CSS, creating backend APIs with Node.js & Express, and deploying resilient web solutions.",
+    skills: ["React", "JavaScript", "Node.js", "Express.js", "TG Bot API", "Tailwind CSS"],
   },
   {
     id: 2,
-    title: "Software Engineer",
-    company: "Apex Digital Systems",
-    location: "San Francisco, CA",
-    duration: "Mar 2022 - Dec 2023",
-    type: "Full-Time",
+    title: "Full-Stack Project Developer",
+    company: "Independent Projects",
+    location: "Remote",
+    duration: "2024",
+    type: "Self-Directed",
     description:
-      "Architected responsive dashboard interfaces, integrated third-party payment gateways, and established CI/CD automated test pipelines with 90%+ code coverage.",
-    skills: ["React", "Express.js", "Tailwind CSS", "MongoDB", "AWS", "Jest"],
+      "Architected and deployed full-stack web applications, including interactive dashboards, web portals, and API integrations. Focused on modular component design, state management, and MongoDB database architecture.",
+    skills: ["Next.js", "React", "MongoDB", "Express.js", "Git", "REST APIs"],
   },
   {
     id: 3,
-    title: "Frontend Developer",
-    company: "PixelCraft Agency",
-    location: "Remote",
-    duration: "Jun 2020 - Feb 2022",
-    type: "Contract",
+    title: "Web Programming Fellow",
+    company: "5 Million Ethiopian Coders Initiative",
+    location: "Ethiopia (Online)",
+    duration: "2024",
+    type: "Program Graduate",
     description:
-      "Built bespoke web platforms and client portals for high-growth tech startups. Collaborated closely with UI/UX designers to translate Figma mockups into pixel-perfect React code.",
-    skills: ["JavaScript", "React", "HTML5/CSS3", "Git", "REST APIs"],
-  },
-  {
-    id: 4,
-    title: "Junior Web Developer",
-    company: "CodeSphere Labs",
-    location: "Remote",
-    duration: "Jan 2019 - May 2020",
-    type: "Internship & Junior",
-    description:
-      "Developed responsive landing pages, handled API integrations, and contributed to open-source developer toolkits used by the internal engineering department.",
-    skills: ["JavaScript", "Bootstrap", "Git", "Node.js", "MySQL"],
+      "Completed an intensive, project-driven software development track focusing on modern front-end engineering, responsive design principles, web standards, and developer workflows.",
+    skills: ["HTML5", "CSS3", "JavaScript", "Git", "Web Architecture"],
   },
 ];
 
@@ -110,7 +99,7 @@ export default function Experience() {
                       <div className="flex justify-between rounded-lg border border-[#16f2b3]/20 bg-[#16f2b3]/5 p-4 font-mono text-xs text-[#d3d8e8]">
                         <div>
                           <p className="text-[#8892b0]">Total Experience</p>
-                          <p className="text-base font-bold text-[#16f2b3]">7 Months</p>
+                          <p className="text-base font-bold text-[#16f2b3]">7+ Months</p>
                         </div>
                         <div className="border-l border-white/10 pl-4">
                           <p className="text-[#8892b0]">Specialty</p>
