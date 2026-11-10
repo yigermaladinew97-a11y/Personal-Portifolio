@@ -41,13 +41,13 @@ export default function Footer() {
               <span className="text-[#16f2b3] font-mono text-sm opacity-85">/&#125;&gt;</span>
             </span>
           </a>
-          <p className="font-mono text-xs text-[#8892b0]">
+          <p className="font-mono text-xs text-[#8892b0] text-center sm:text-left">
             © {currentYear} Developer Portfolio. Designed & Built with ❤️ and code.
           </p>
         </div>
 
         {/* Tech stack badge */}
-        <div className="flex items-center gap-2 font-mono text-xs text-[#8892b0]">
+        <div className="flex flex-wrap items-center justify-center gap-2 font-mono text-xs text-[#8892b0]">
           <span>Built with</span>
           <span className="rounded bg-white/5 px-2 py-0.5 text-[#16f2b3]">
             React

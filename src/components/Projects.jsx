@@ -114,7 +114,7 @@ export default function Projects() {
               key={project.id}
               className="gradient-border group relative rounded-2xl transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)]"
             >
-              <div className="flex h-full flex-col justify-between rounded-2xl bg-[#0a0d1a] p-6 sm:p-8">
+              <div className="flex h-full flex-col justify-between rounded-2xl bg-[#0a0d1a] p-5 sm:p-8">
                 <div>
                   {/* Top bar with terminal dots & project tag */}
                   <div className="flex items-center justify-between border-b border-white/5 pb-4">
@@ -134,7 +134,7 @@ export default function Projects() {
 
                   {/* Title & Role */}
                   <div className="mt-5">
-                    <h3 className="font-display text-2xl font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3]">
+                    <h3 className="font-display text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3] sm:text-2xl">
                       {project.title}
                     </h3>
                     <p className="mt-1 font-mono text-xs text-[#b249f8]">
@@ -144,13 +144,13 @@ export default function Projects() {
 
                   {/* Project Graphic / Mockup Card */}
                   <div className={`mt-5 rounded-xl border border-white/5 bg-gradient-to-br ${project.gradient} p-4 backdrop-blur-sm`}>
-                    <div className="flex items-center justify-between rounded-lg bg-[#0d1224]/80 p-3 font-mono text-xs">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 rounded-lg bg-[#0d1224]/80 p-3 font-mono text-xs">
                       <div className="flex items-center gap-2 text-[#d3d8e8]">
                         <span className="size-2 rounded-full bg-[#16f2b3] animate-pulse" />
                         <span>System Status:</span>
                         <span className="text-[#16f2b3]">Production Live</span>
                       </div>
-                      <div className="flex gap-4 text-[#8892b0]">
+                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-[#8892b0]">
                         {Object.entries(project.stats).map(([k, v]) => (
                           <span key={k}>
                             {k}: <strong className="text-white">{v}</strong>
@@ -215,10 +215,10 @@ export default function Projects() {
             href="https://github.com/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-[#101426] px-8 py-3.5 font-mono text-sm text-[#d3d8e8] transition-all duration-300 hover:border-[#16f2b3]/50 hover:text-[#16f2b3] hover:shadow-[0_0_25px_rgba(22,242,179,0.15)] hover:-translate-y-1"
+            className="inline-flex max-w-full items-center justify-center gap-2.5 rounded-full border border-white/10 bg-[#101426] px-5 py-3 text-xs font-mono text-[#d3d8e8] transition-all duration-300 hover:border-[#16f2b3]/50 hover:text-[#16f2b3] hover:shadow-[0_0_25px_rgba(22,242,179,0.15)] hover:-translate-y-1 sm:px-8 sm:py-3.5 sm:text-sm"
           >
-            <span>View More Projects on GitHub</span>
-            <svg className="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <span className="truncate">View More Projects on GitHub</span>
+            <svg className="size-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </a>

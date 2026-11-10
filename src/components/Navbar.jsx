@@ -115,13 +115,13 @@ export default function Navbar() {
               : "opacity-0 pointer-events-none"
             }`}
         >
-          <div className="flex h-full flex-col items-center justify-center gap-6">
+          <div className="flex min-h-full flex-col items-center justify-center gap-6 overflow-y-auto px-6 py-20">
             {navLinks.map((link, index) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="group text-2xl font-medium text-[#d3d8e8] transition-all duration-300 hover:text-[#16f2b3]"
+                className="group text-xl font-medium text-[#d3d8e8] transition-all duration-300 hover:text-[#16f2b3] sm:text-2xl"
                 style={{
                   transitionDelay: menuOpen ? `${index * 60}ms` : "0ms",
                   transform: menuOpen ? "translateY(0)" : "translateY(20px)",
@@ -137,7 +137,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
-              className="mt-4 rounded-full border border-[#16f2b3] px-8 py-3 text-lg text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3]/10"
+              className="mt-2 rounded-full border border-[#16f2b3] px-8 py-3 text-base text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3]/10 sm:text-lg"
               style={{
                 transitionDelay: menuOpen ? `${navLinks.length * 60}ms` : "0ms",
                 transform: menuOpen ? "translateY(0)" : "translateY(20px)",

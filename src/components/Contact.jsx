@@ -110,7 +110,7 @@ export default function Contact() {
           {/* ─── Left Column: Interactive Contact Form ─── */}
           <div className="lg:col-span-7">
             <div className="gradient-border relative rounded-2xl">
-              <div className="rounded-2xl bg-[#0a0d1a] p-6 sm:p-10">
+              <div className="rounded-2xl bg-[#0a0d1a] p-5 sm:p-10">
                 <div className="mb-6 flex items-center justify-between border-b border-white/5 pb-4">
                   <div className="flex items-center gap-2">
                     <span className="size-3 rounded-full bg-[#ff5f57]" />

@@ -163,18 +163,18 @@ export default function Skills() {
         {/* ─── Infinite Marquee Banner (Abu Said signature) ─── */}
         <div className="relative mb-16 overflow-hidden py-4">
           {/* Gradient fade on edges */}
-          <div className="pointer-events-none absolute left-0 top-0 z-10 h-full w-20 bg-gradient-to-r from-[#0d1224] to-transparent" />
-          <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-20 bg-gradient-to-l from-[#0d1224] to-transparent" />
+          <div className="pointer-events-none absolute left-0 top-0 z-10 h-full w-8 bg-gradient-to-r from-[#0d1224] to-transparent sm:w-20" />
+          <div className="pointer-events-none absolute right-0 top-0 z-10 h-full w-8 bg-gradient-to-l from-[#0d1224] to-transparent sm:w-20" />
 
           {/* Marquee Track */}
-          <div className="marquee-track flex gap-6 hover:[animation-play-state:paused]">
+          <div className="marquee-track flex gap-4 sm:gap-6 hover:[animation-play-state:paused]">
             {[...skillsData, ...skillsData].map((skill, index) => (
               <div
                 key={`${skill.name}-${index}`}
-                className="glass-card flex shrink-0 items-center gap-3 rounded-xl border border-white/5 bg-[#101426]/60 px-5 py-3 transition-all duration-300 hover:border-[#16f2b3]/40 hover:shadow-[0_0_20px_rgba(22,242,179,0.15)]"
+                className="glass-card flex shrink-0 items-center gap-2.5 rounded-xl border border-white/5 bg-[#101426]/60 px-4 py-2.5 transition-all duration-300 hover:border-[#16f2b3]/40 hover:shadow-[0_0_20px_rgba(22,242,179,0.15)] sm:gap-3 sm:px-5 sm:py-3"
               >
                 <div className="shrink-0">{skill.icon}</div>
-                <span className="font-mono text-sm font-medium text-[#d3d8e8]">
+                <span className="font-mono text-xs font-medium text-[#d3d8e8] sm:text-sm">
                   {skill.name}
                 </span>
               </div>
@@ -183,12 +183,12 @@ export default function Skills() {
         </div>
 
         {/* ─── Category Filter Tabs ─── */}
-        <div className="mb-10 flex flex-wrap items-center justify-center gap-2">
+        <div className="mb-10 flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
           {categories.map((cat) => (
             <button
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
-              className={`rounded-full px-5 py-2 text-xs font-mono uppercase tracking-wider transition-all duration-300 ${
+              className={`rounded-full px-3.5 py-1.5 text-[11px] font-mono uppercase tracking-wider transition-all duration-300 sm:px-5 sm:py-2 sm:text-xs ${
                 activeCategory === cat.id
                   ? "bg-gradient-to-r from-[#16f2b3] to-[#b249f8] text-[#0d1224] font-bold shadow-[0_0_15px_rgba(22,242,179,0.3)]"
                   : "border border-white/10 bg-[#101426]/50 text-[#8892b0] hover:border-[#16f2b3]/30 hover:text-white"
@@ -200,7 +200,7 @@ export default function Skills() {
         </div>
 
         {/* ─── Interactive Skills Grid ─── */}
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
           {filteredSkills.map((skill) => (
             <div
               key={skill.name}

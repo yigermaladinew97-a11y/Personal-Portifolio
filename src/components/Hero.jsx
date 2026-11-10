@@ -100,20 +100,20 @@ export default function Hero() {
           <h3 className="font-mono text-lg text-[#d3d8e8] md:text-xl">
             Hey, I'm
           </h3>
-          <h1 className="mt-2 font-display text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-[3.5rem] lg:text-6xl">
+          <h1 className="mt-2 font-display text-3xl font-bold leading-tight tracking-tight break-words sm:text-5xl md:text-[3.5rem] lg:text-6xl">
             <span className="bg-gradient-to-r from-[#16f2b3] via-[#b249f8] to-[#ff6b6b] bg-clip-text text-transparent">
               YIGERMAL ADINEW
             </span>
           </h1>
 
           {/* Typing role */}
-          <div className="mt-3 flex items-center gap-1 font-mono text-lg text-[#8892b0] md:text-xl">
+          <div className="mt-3 flex items-center gap-1 font-mono text-base text-[#8892b0] sm:text-lg md:text-xl">
             <span className="text-[#b249f8]">&gt;</span>
-            <span>{displayText}</span>
+            <span className="break-words">{displayText}</span>
             <span className="animate-blink ml-0.5 inline-block h-5 w-[2px] bg-[#16f2b3]" />
           </div>
 
-          <p className="mt-6 max-w-lg text-base leading-relaxed text-[#8892b0]">
+          <p className="mt-6 max-w-lg text-sm leading-relaxed text-[#8892b0] sm:text-base">
             I'm a passionate software developer specializing in building
             exceptional digital experiences. Currently focused on building
             accessible, human-centered products with modern web technologies.
@@ -136,10 +136,10 @@ export default function Hero() {
           </div>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-wrap gap-3 sm:gap-4">
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#16f2b3] to-[#0ea5e9] px-6 py-3 text-sm font-semibold text-[#0d1224] transition-all duration-300 hover:shadow-[0_0_30px_rgba(22,242,179,0.3)] hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#16f2b3] to-[#0ea5e9] px-5 py-2.5 sm:px-6 sm:py-3 text-sm font-semibold text-[#0d1224] transition-all duration-300 hover:shadow-[0_0_30px_rgba(22,242,179,0.3)] hover:-translate-y-0.5"
             >
               Contact Me
               <svg
@@ -158,7 +158,7 @@ export default function Hero() {
             </a>
             <a
               href="#"
-              className="inline-flex items-center gap-2 rounded-full border border-[#16f2b3]/40 px-6 py-3 text-sm text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3]/10 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-[#16f2b3]/40 px-5 py-2.5 sm:px-6 sm:py-3 text-sm text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3]/10 hover:-translate-y-0.5"
             >
               Get Resume
               <svg
@@ -195,9 +195,9 @@ export default function Hero() {
                 </div>
               </div>
             </div>
-            <div className="absolute -right-2 top-6 rounded-2xl border border-white/10 bg-[#11172b]/90 px-4 py-3 shadow-xl backdrop-blur-md sm:-right-6 sm:top-12">
-              <p className="font-mono text-[10px] uppercase tracking-widest text-[#8892b0]">Currently</p>
-              <p className="mt-1 text-sm font-medium text-white">Creating for the web</p>
+            <div className="absolute right-2 top-4 rounded-xl border border-white/10 bg-[#11172b]/90 px-3 py-2 shadow-xl backdrop-blur-md sm:-right-4 sm:top-12 sm:rounded-2xl sm:px-4 sm:py-3">
+              <p className="font-mono text-[9px] uppercase tracking-widest text-[#8892b0] sm:text-[10px]">Currently</p>
+              <p className="mt-0.5 text-xs font-medium text-white sm:mt-1 sm:text-sm">Creating for the web</p>
             </div>
           </div>
         </div>

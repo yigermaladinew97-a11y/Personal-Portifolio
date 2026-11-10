@@ -23,10 +23,10 @@ function SectionHeader({ subtitle, title, highlightWord }) {
   const parts = title.split(highlightWord);
   return (
     <div className="mb-12 text-center">
-      <p className="mb-3 font-mono text-sm tracking-widest text-[#16f2b3]">
+      <p className="mb-3 font-mono text-xs tracking-widest text-[#16f2b3] sm:text-sm">
         {subtitle}
       </p>
-      <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
+      <h2 className="font-display text-2xl font-bold tracking-tight break-words sm:text-4xl md:text-5xl">
         {parts[0]}
         <span className="bg-gradient-to-r from-[#16f2b3] via-[#b249f8] to-[#ff6b6b] bg-clip-text text-transparent">
           {highlightWord}
@@ -34,7 +34,7 @@ function SectionHeader({ subtitle, title, highlightWord }) {
         {parts[1] || ""}
       </h2>
       {/* Glowing underline */}
-      <div className="mx-auto mt-4 h-1 w-24 rounded-full bg-gradient-to-r from-[#16f2b3] to-[#b249f8] shadow-[0_0_12px_rgba(22,242,179,0.4)]" />
+      <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-[#16f2b3] to-[#b249f8] shadow-[0_0_12px_rgba(22,242,179,0.4)] sm:w-24" />
     </div>
   );
 }
@@ -56,12 +56,12 @@ export default function About() {
         <div className="grid gap-10 md:grid-cols-2 md:gap-16 lg:gap-20">
           {/* ─── Left: Decorative Image / Avatar Area ─── */}
           <div className="flex items-center justify-center">
-            <div className="relative">
+            <div className="relative w-full max-w-md">
               {/* Glow behind */}
               <div className="absolute -inset-4 rounded-2xl bg-gradient-to-br from-[#16f2b3]/20 via-[#b249f8]/10 to-[#ff6b6b]/20 opacity-50 blur-2xl" />
 
               <div className="gradient-border relative rounded-2xl">
-                <div className="rounded-2xl bg-[#0a0d1a] p-8 sm:p-10">
+                <div className="rounded-2xl bg-[#0a0d1a] p-5 sm:p-8 md:p-10">
                   {/* Decorative code-style avatar */}
                   <div className="space-y-4 font-mono text-sm">
                     <div className="flex items-center gap-3 text-[#8892b0]">
@@ -83,13 +83,13 @@ export default function About() {
                     {personalData.details.map((item) => (
                       <div
                         key={item.label}
-                        className="flex items-center justify-between gap-4"
+                        className="flex items-center justify-between gap-3 text-xs sm:text-sm"
                       >
-                        <span className="text-[#8892b0]">{item.label}:</span>
+                        <span className="shrink-0 text-[#8892b0]">{item.label}:</span>
                         <span
-                          className={`text-right ${
+                          className={`truncate text-right ${
                             item.highlight
-                              ? "rounded-full bg-[#16f2b3]/10 px-3 py-0.5 text-[#16f2b3]"
+                              ? "rounded-full bg-[#16f2b3]/10 px-2.5 py-0.5 text-[#16f2b3]"
                               : "text-[#d3d8e8]"
                           }`}
                         >

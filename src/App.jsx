@@ -10,7 +10,7 @@ import Footer from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="relative min-h-screen bg-[#0d1224] font-sans text-white">
+    <div className="relative min-h-screen w-full overflow-x-hidden bg-[#0d1224] font-sans text-white">
       {/* Floating ambient glow orbs */}
       <div className="glow-orb glow-orb-1" />
       <div className="glow-orb glow-orb-2" />

@@ -107,16 +107,16 @@ export default function Education() {
             {educationList.map((edu) => (
               <div
                 key={edu.id}
-                className="glass-card group relative rounded-2xl border border-white/5 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#16f2b3]/40 hover:shadow-[0_10px_30px_rgba(22,242,179,0.1)] sm:p-7"
+                className="glass-card group relative rounded-2xl border border-white/5 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#16f2b3]/40 hover:shadow-[0_10px_30px_rgba(22,242,179,0.1)] sm:p-7"
               >
                 {/* Header row with Icon, duration, and grade */}
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4">
                   <div className="flex items-center gap-3">
-                    <div className="grid size-12 place-items-center rounded-xl border border-white/10 bg-[#101426] transition-transform duration-300 group-hover:scale-110">
+                    <div className="grid size-11 sm:size-12 shrink-0 place-items-center rounded-xl border border-white/10 bg-[#101426] transition-transform duration-300 group-hover:scale-110">
                       {edu.icon}
                     </div>
                     <div>
-                      <h4 className="font-display text-lg font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3] sm:text-xl">
+                      <h4 className="font-display text-base font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3] sm:text-xl">
                         {edu.title}
                       </h4>
                       <p className="font-mono text-xs text-[#b249f8]">
@@ -125,7 +125,7 @@ export default function Education() {
                     </div>
                   </div>
 
-                  <span className="shrink-0 rounded-full border border-[#16f2b3]/30 bg-[#16f2b3]/10 px-3 py-1 font-mono text-xs text-[#16f2b3]">
+                  <span className="self-start sm:self-auto shrink-0 rounded-full border border-[#16f2b3]/30 bg-[#16f2b3]/10 px-3 py-1 font-mono text-xs text-[#16f2b3]">
                     {edu.duration}
                   </span>
                 </div>
@@ -166,7 +166,7 @@ export default function Education() {
             </h3>
 
             {/* EthioCoders Featured Showcase Card */}
-            <div className="glass-card group relative rounded-2xl border border-[#16f2b3]/30 bg-[#101426]/90 p-6 transition-all duration-300 hover:border-[#16f2b3]/60 hover:shadow-[0_10px_35px_rgba(22,242,179,0.15)] sm:p-7">
+            <div className="glass-card group relative rounded-2xl border border-[#16f2b3]/30 bg-[#101426]/90 p-5 transition-all duration-300 hover:border-[#16f2b3]/60 hover:shadow-[0_10px_35px_rgba(22,242,179,0.15)] sm:p-7">
               {/* Glowing highlight indicator */}
               <div className="absolute -top-px left-8 right-8 h-px bg-gradient-to-r from-transparent via-[#16f2b3] to-transparent" />
 
