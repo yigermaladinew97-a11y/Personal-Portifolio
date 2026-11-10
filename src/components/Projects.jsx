@@ -8,29 +8,33 @@ const projectsData = [
     category: "fullstack",
     type: "FULL-STACK PLATFORM",
     description:
-      "A real-time workspace for distributed developer teams featuring live collaborative code editing, threaded architectural discussions, automated review bots, and integrated CI/CD webhooks.",
-    tools: ["React", "Next.js", "Node.js", "Socket.io", "PostgreSQL", "Tailwind CSS"],
-    role: "Full-Stack Engineer",
+      "A real-time workspace for distributed developer teams featuring live collaborative code editing, threaded architectural discussions, automated review bots, and integrated webhooks.",
+    tools: ["React", "Next.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+    role: "Full-Stack Developer",
     code: "https://github.com/",
-    demo: "https://example.com/",
+    demo: "https://devnexus.example.com",
     featured: true,
     stats: { users: "10k+", stars: "1.2k" },
     gradient: "from-[#16f2b3]/20 via-[#b249f8]/10 to-[#ff6b6b]/10",
+    image:
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
   },
   {
     id: 2,
-    title: "PromptPulse — AI Workflow Orchestrator",
-    category: "ai",
-    type: "AI & CLOUD APP",
+    title: "TeleBot Pro — Automated Telegram Management Bot",
+    category: "bots",
+    type: "TG BOT & BACKEND",
     description:
-      "An enterprise LLM orchestration tool designed to evaluate, compare, and benchmark prompt pipelines across OpenAI, Anthropic, and Gemini models with latency and token cost analytics.",
-    tools: ["TypeScript", "React", "Python", "FastAPI", "Redis", "Vector DB"],
-    role: "Lead Architect",
+      "A high-speed automated Telegram bot featuring multi-level interactive menus, user management pipelines, broadcast scheduling, custom command handlers, and webhook architecture.",
+    tools: ["Node.js", "JavaScript", "TG Bot API", "Express.js", "MongoDB"],
+    role: "Bot & Backend Architect",
     code: "https://github.com/",
-    demo: "https://example.com/",
+    demo: "https://t.me/example_bot",
     featured: true,
-    stats: { queries: "2M+", latency: "140ms" },
+    stats: { messages: "50k+", uptime: "99.9%" },
     gradient: "from-[#b249f8]/20 via-[#ff6b6b]/15 to-[#16f2b3]/10",
+    image:
+      "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
   },
   {
     id: 3,
@@ -39,28 +43,32 @@ const projectsData = [
     type: "FINTECH DASHBOARD",
     description:
       "High-frequency cryptocurrency market tracker displaying streaming order books, Candlestick charting, portfolio balancing algorithms, and instant trade alerts via WebSockets.",
-    tools: ["React", "TypeScript", "Tailwind CSS", "Chart.js", "WebSocket API"],
+    tools: ["React", "TypeScript", "Tailwind CSS", "Chart.js", "REST APIs"],
     role: "Frontend Specialist",
     code: "https://github.com/",
-    demo: "https://example.com/",
+    demo: "https://cryptopulse.example.com",
     featured: false,
     stats: { pairs: "500+", uptime: "99.9%" },
     gradient: "from-[#0ea5e9]/20 via-[#16f2b3]/15 to-[#b249f8]/10",
+    image:
+      "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1200&q=80",
   },
   {
     id: 4,
-    title: "ShopSphere — Headless E-Commerce Suite",
+    title: "ShopSphere — Modern E-Commerce Storefront",
     category: "fullstack",
-    type: "HEADLESS COMMERCE",
+    type: "E-COMMERCE SUITE",
     description:
-      "Modern e-commerce platform built on headless microservices with sub-second page transitions, Stripe checkout integration, Algolia instant search, and a self-hosted admin inventory panel.",
-    tools: ["Next.js", "Express.js", "MongoDB", "Stripe API", "AWS S3", "Docker"],
+      "Fast, responsive e-commerce web application with sub-second page transitions, full shopping cart management, product filtering, and an intuitive customer checkout experience.",
+    tools: ["Next.js", "React", "Express.js", "MongoDB", "Tailwind CSS", "Stripe API"],
     role: "Full-Stack Developer",
     code: "https://github.com/",
-    demo: "https://example.com/",
+    demo: "https://shopsphere.example.com",
     featured: false,
-    stats: { transactions: "$500k+", orders: "25k" },
+    stats: { orders: "25k+", rating: "4.9★" },
     gradient: "from-[#ff6b6b]/20 via-[#b249f8]/15 to-[#16f2b3]/10",
+    image:
+      "https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=1200&q=80",
   },
 ];
 
@@ -68,7 +76,7 @@ const filterCategories = [
   { id: "all", label: "All Projects" },
   { id: "fullstack", label: "Full Stack" },
   { id: "frontend", label: "Frontend" },
-  { id: "ai", label: "AI & Cloud" },
+  { id: "bots", label: "TG Bots" },
 ];
 
 export default function Projects() {
@@ -142,15 +150,55 @@ export default function Projects() {
                     </p>
                   </div>
 
-                  {/* Project Graphic / Mockup Card */}
-                  <div className={`mt-5 rounded-xl border border-white/5 bg-gradient-to-br ${project.gradient} p-4 backdrop-blur-sm`}>
-                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 rounded-lg bg-[#0d1224]/80 p-3 font-mono text-xs">
-                      <div className="flex items-center gap-2 text-[#d3d8e8]">
-                        <span className="size-2 rounded-full bg-[#16f2b3] animate-pulse" />
-                        <span>System Status:</span>
-                        <span className="text-[#16f2b3]">Production Live</span>
+                  {/* Project Screenshot / Mockup Frame */}
+                  <div className="relative mt-5 overflow-hidden rounded-xl border border-white/10 bg-[#0d1224] transition-all duration-500 group-hover:border-[#16f2b3]/40 group-hover:shadow-[0_12px_30px_rgba(22,242,179,0.12)]">
+                    {/* Simulated Browser Bar */}
+                    <div className="flex items-center justify-between border-b border-white/5 bg-[#101426]/90 px-3.5 py-2 backdrop-blur-md">
+                      <div className="flex items-center gap-1.5">
+                        <span className="size-2 rounded-full bg-[#ff5f57]/80" />
+                        <span className="size-2 rounded-full bg-[#febc2e]/80" />
+                        <span className="size-2 rounded-full bg-[#28c840]/80" />
                       </div>
-                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-[#8892b0]">
+                      <span className="truncate px-2 font-mono text-[10px] text-[#8892b0]/80">
+                        {project.demo.replace("https://", "")}
+                      </span>
+                      <div className="flex items-center gap-1.5 text-[#16f2b3]">
+                        <span className="size-1.5 rounded-full bg-[#16f2b3] animate-pulse" />
+                        <span className="font-mono text-[9px] uppercase tracking-wider">Live</span>
+                      </div>
+                    </div>
+
+                    {/* Image with zoom effect */}
+                    <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0d1224]">
+                      <img
+                        src={project.image}
+                        alt={project.title}
+                        loading="lazy"
+                        className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                      {/* Gradient overlay on bottom */}
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0a0d1a] via-transparent to-transparent opacity-60" />
+
+                      {/* Floating quick preview button on hover */}
+                      <div className="absolute inset-0 flex items-center justify-center opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:opacity-100">
+                        <a
+                          href={project.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-2 rounded-full bg-[#16f2b3] px-4 py-2 font-mono text-xs font-bold text-[#0d1224] shadow-[0_0_20px_rgba(22,242,179,0.5)] transition-transform hover:scale-105"
+                        >
+                          <span>Explore Project</span>
+                          <svg className="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Stats footer bar */}
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/5 bg-[#101426]/70 px-4 py-2 font-mono text-[11px] text-[#8892b0]">
+                      <span className="text-[#16f2b3]">Production Ready</span>
+                      <div className="flex gap-3">
                         {Object.entries(project.stats).map(([k, v]) => (
                           <span key={k}>
                             {k}: <strong className="text-white">{v}</strong>
