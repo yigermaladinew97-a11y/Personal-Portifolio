@@ -155,7 +155,7 @@ export default function Skills() {
 
       <div className="mx-auto max-w-7xl px-5 md:px-10">
         <SectionHeader
-          subtitle="// MY ARSENAL"
+          subtitle="// WHAT I CAN DO"
           title="Skills & Technologies"
           highlightWord="Skills"
         />
