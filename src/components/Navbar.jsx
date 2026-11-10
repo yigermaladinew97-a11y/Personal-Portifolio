@@ -28,17 +28,15 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
           ? "bg-[#0d1224]/80 shadow-[0_4px_30px_rgba(0,0,0,0.4)] backdrop-blur-xl"
           : "bg-transparent"
-      }`}
+        }`}
     >
       {/* Bottom glow line */}
       <div
-        className={`absolute bottom-0 left-0 right-0 h-px transition-opacity duration-300 ${
-          scrolled ? "opacity-100" : "opacity-0"
-        }`}
+        className={`absolute bottom-0 left-0 right-0 h-px transition-opacity duration-300 ${scrolled ? "opacity-100" : "opacity-0"
+          }`}
         style={{
           background:
             "linear-gradient(90deg, transparent, #16f2b3, #b249f8, transparent)",
@@ -97,29 +95,25 @@ export default function Navbar() {
           onClick={() => setMenuOpen((o) => !o)}
         >
           <span
-            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${
-              menuOpen ? "translate-y-[7px] rotate-45" : ""
-            }`}
+            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${menuOpen ? "translate-y-[7px] rotate-45" : ""
+              }`}
           />
           <span
-            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${
-              menuOpen ? "opacity-0 scale-0" : ""
-            }`}
+            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${menuOpen ? "opacity-0 scale-0" : ""
+              }`}
           />
           <span
-            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${
-              menuOpen ? "-translate-y-[7px] -rotate-45" : ""
-            }`}
+            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${menuOpen ? "-translate-y-[7px] -rotate-45" : ""
+              }`}
           />
         </button>
 
         {/* Mobile Menu Overlay */}
         <div
-          className={`fixed inset-0 z-40 bg-[#0d1224]/95 backdrop-blur-xl transition-all duration-500 md:hidden ${
-            menuOpen
+          className={`fixed inset-0 z-40 bg-[#0d1224]/95 backdrop-blur-xl transition-all duration-500 md:hidden ${menuOpen
               ? "opacity-100 pointer-events-auto"
               : "opacity-0 pointer-events-none"
-          }`}
+            }`}
         >
           <div className="flex h-full flex-col items-center justify-center gap-6">
             {navLinks.map((link, index) => (
