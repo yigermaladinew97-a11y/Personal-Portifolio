@@ -4,6 +4,23 @@ import { SectionHeader } from "./About";
 const projectsData = [
   {
     id: 1,
+    title: "Natanim Fund — Community Financial Telegram Bot",
+    category: "bots",
+    type: "FINTECH BOT & BACKEND",
+    description:
+      "A production-grade financial Telegram bot engineered for Arbaminch University Christian Students fellowship to manage monthly community fund obligations, verify CBE Bank & CBE Birr transfers, automate dual-calendar reminders, and export audit-ready CSV reports.",
+    tools: ["Node.js", "Telegraf API", "SQLite / Turso", "better-sqlite3", "node-cron", "JavaScript"],
+    role: "Lead Backend & Bot Architect",
+    code: "https://github.com/yigermaladinew97-a11y/Natanim-Fund-",
+    demo: "https://github.com/yigermaladinew97-a11y/Natanim-Fund-",
+    featured: true,
+    stats: { transactions: "ACID SQLite", i18n: "Amharic & EN" },
+    gradient: "from-[#16f2b3]/20 via-[#0ea5e9]/15 to-[#b249f8]/10",
+    image:
+      "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    id: 2,
     title: "DevNexus — Team Collaboration & Code Space",
     category: "fullstack",
     type: "FULL-STACK PLATFORM",
@@ -11,30 +28,13 @@ const projectsData = [
       "A real-time workspace for distributed developer teams featuring live collaborative code editing, threaded architectural discussions, automated review bots, and integrated webhooks.",
     tools: ["React", "Next.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
     role: "Full-Stack Developer",
-    code: "https://github.com/",
+    code: "https://github.com/yigermaladinew97-a11y",
     demo: "https://devnexus.example.com",
     featured: true,
     stats: { users: "10k+", stars: "1.2k" },
     gradient: "from-[#16f2b3]/20 via-[#b249f8]/10 to-[#ff6b6b]/10",
     image:
       "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
-  },
-  {
-    id: 2,
-    title: "TeleBot Pro — Automated Telegram Management Bot",
-    category: "bots",
-    type: "TG BOT & BACKEND",
-    description:
-      "A high-speed automated Telegram bot featuring multi-level interactive menus, user management pipelines, broadcast scheduling, custom command handlers, and webhook architecture.",
-    tools: ["Node.js", "JavaScript", "TG Bot API", "Express.js", "MongoDB"],
-    role: "Bot & Backend Architect",
-    code: "https://github.com/",
-    demo: "https://t.me/example_bot",
-    featured: true,
-    stats: { messages: "50k+", uptime: "99.9%" },
-    gradient: "from-[#b249f8]/20 via-[#ff6b6b]/15 to-[#16f2b3]/10",
-    image:
-      "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
   },
   {
     id: 3,
