@@ -115,33 +115,33 @@ export default function Projects() {
         </div>
 
         {/* ─── Projects Grid ─── */}
-        <div className="grid gap-8 lg:grid-cols-2">
+        <div className="grid gap-6 sm:gap-8 lg:grid-cols-2">
           {filteredProjects.map((project, index) => (
             <div
               key={project.id}
               className="gradient-border group relative rounded-2xl transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,0,0,0.4)]"
             >
-              <div className="flex h-full flex-col justify-between rounded-2xl bg-[#0a0d1a] p-5 sm:p-8">
+              <div className="flex h-full flex-col justify-between rounded-2xl bg-[#0a0d1a] p-4 sm:p-6 md:p-8">
                 <div>
                   {/* Top bar with terminal dots & project tag */}
-                  <div className="flex items-center justify-between border-b border-white/5 pb-4">
-                    <div className="flex items-center gap-2">
-                      <span className="size-2.5 rounded-full bg-[#ff5f57]" />
-                      <span className="size-2.5 rounded-full bg-[#febc2e]" />
-                      <span className="size-2.5 rounded-full bg-[#28c840]" />
-                      <span className="ml-2 font-mono text-xs text-[#8892b0]">
+                  <div className="flex items-center justify-between border-b border-white/5 pb-3 sm:pb-4 gap-2">
+                    <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                      <span className="size-2 sm:size-2.5 rounded-full bg-[#ff5f57]" />
+                      <span className="size-2 sm:size-2.5 rounded-full bg-[#febc2e]" />
+                      <span className="size-2 sm:size-2.5 rounded-full bg-[#28c840]" />
+                      <span className="ml-1 sm:ml-2 font-mono text-[11px] sm:text-xs text-[#8892b0]">
                         project_0{index + 1}.tsx
                       </span>
                     </div>
 
-                    <span className="rounded-full border border-[#16f2b3]/30 bg-[#16f2b3]/10 px-3 py-0.5 font-mono text-[10px] uppercase tracking-wider text-[#16f2b3]">
+                    <span className="shrink-0 rounded-full border border-[#16f2b3]/30 bg-[#16f2b3]/10 px-2.5 sm:px-3 py-0.5 font-mono text-[9px] sm:text-[10px] uppercase tracking-wider text-[#16f2b3]">
                       {project.type}
                     </span>
                   </div>
 
                   {/* Title & Role */}
-                  <div className="mt-5">
-                    <h3 className="font-display text-xl font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3] sm:text-2xl">
+                  <div className="mt-4 sm:mt-5">
+                    <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3] leading-snug">
                       {project.title}
                     </h3>
                     <p className="mt-1 font-mono text-xs text-[#b249f8]">
@@ -150,18 +150,18 @@ export default function Projects() {
                   </div>
 
                   {/* Project Screenshot / Mockup Frame */}
-                  <div className="relative mt-5 overflow-hidden rounded-xl border border-white/10 bg-[#0d1224] transition-all duration-500 group-hover:border-[#16f2b3]/40 group-hover:shadow-[0_12px_30px_rgba(22,242,179,0.12)]">
+                  <div className="relative mt-4 sm:mt-5 overflow-hidden rounded-xl border border-white/10 bg-[#0d1224] transition-all duration-500 group-hover:border-[#16f2b3]/40 group-hover:shadow-[0_12px_30px_rgba(22,242,179,0.12)]">
                     {/* Simulated Browser Bar */}
-                    <div className="flex items-center justify-between border-b border-white/5 bg-[#101426]/90 px-3.5 py-2 backdrop-blur-md">
-                      <div className="flex items-center gap-1.5">
-                        <span className="size-2 rounded-full bg-[#ff5f57]/80" />
-                        <span className="size-2 rounded-full bg-[#febc2e]/80" />
-                        <span className="size-2 rounded-full bg-[#28c840]/80" />
+                    <div className="flex items-center justify-between gap-2 border-b border-white/5 bg-[#101426]/90 px-3 sm:px-3.5 py-2 backdrop-blur-md">
+                      <div className="flex items-center gap-1.5 shrink-0">
+                        <span className="size-1.5 sm:size-2 rounded-full bg-[#ff5f57]/80" />
+                        <span className="size-1.5 sm:size-2 rounded-full bg-[#febc2e]/80" />
+                        <span className="size-1.5 sm:size-2 rounded-full bg-[#28c840]/80" />
                       </div>
-                      <span className="truncate px-2 font-mono text-[10px] text-[#8892b0]/80">
+                      <span className="min-w-0 flex-1 truncate px-2 text-center font-mono text-[9px] sm:text-[10px] text-[#8892b0]/80">
                         {project.demo.replace("https://", "")}
                       </span>
-                      <div className="flex items-center gap-1.5 text-[#16f2b3]">
+                      <div className="flex items-center gap-1.5 shrink-0 text-[#16f2b3]">
                         <span className="size-1.5 rounded-full bg-[#16f2b3] animate-pulse" />
                         <span className="font-mono text-[9px] uppercase tracking-wider">Live</span>
                       </div>
@@ -195,12 +195,12 @@ export default function Projects() {
                     </div>
 
                     {/* Stats footer bar */}
-                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/5 bg-[#101426]/70 px-4 py-2 font-mono text-[11px] text-[#8892b0]">
-                      <span className="text-[#16f2b3]">Production Ready</span>
-                      <div className="flex gap-3">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 sm:gap-2 border-t border-white/5 bg-[#101426]/70 px-3 sm:px-4 py-2 font-mono text-[10px] sm:text-[11px] text-[#8892b0]">
+                      <span className="text-[#16f2b3] shrink-0 font-medium">✓ Production Ready</span>
+                      <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                         {Object.entries(project.stats).map(([k, v]) => (
-                          <span key={k}>
-                            {k}: <strong className="text-white">{v}</strong>
+                          <span key={k} className="inline-flex items-center gap-1">
+                            <span className="opacity-75">{k}:</span> <strong className="text-white">{v}</strong>
                           </span>
                         ))}
                       </div>
@@ -208,16 +208,16 @@ export default function Projects() {
                   </div>
 
                   {/* Description */}
-                  <p className="mt-5 text-sm leading-relaxed text-[#8892b0]">
+                  <p className="mt-4 sm:mt-5 text-xs sm:text-sm leading-relaxed text-[#8892b0]">
                     {project.description}
                   </p>
 
                   {/* Tech Stack Tags */}
-                  <div className="mt-6 flex flex-wrap gap-2">
+                  <div className="mt-4 sm:mt-6 flex flex-wrap gap-1.5 sm:gap-2">
                     {project.tools.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-md border border-white/5 bg-[#101426] px-2.5 py-1 font-mono text-[11px] text-[#d3d8e8] transition-colors group-hover:border-[#16f2b3]/20"
+                        className="rounded-md border border-white/5 bg-[#101426] px-2 sm:px-2.5 py-0.5 sm:py-1 font-mono text-[10px] sm:text-[11px] text-[#d3d8e8] transition-colors group-hover:border-[#16f2b3]/20"
                       >
                         {tech}
                       </span>
@@ -226,27 +226,27 @@ export default function Projects() {
                 </div>
 
                 {/* Bottom Action Links */}
-                <div className="mt-8 flex items-center justify-between border-t border-white/5 pt-5">
+                <div className="mt-6 sm:mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-white/5 pt-4 sm:pt-5">
                   <a
                     href={project.code}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-mono text-xs text-[#8892b0] transition-colors hover:text-[#16f2b3]"
+                    className="inline-flex items-center gap-2 font-mono text-xs text-[#8892b0] transition-colors hover:text-[#16f2b3] py-1"
                   >
-                    <svg className="size-4" fill="currentColor" viewBox="0 0 24 24">
+                    <svg className="size-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
                     </svg>
-                    Source Code
+                    <span>Source Code</span>
                   </a>
 
                   <a
                     href={project.demo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full border border-[#16f2b3]/40 bg-[#16f2b3]/10 px-4 py-2 font-mono text-xs font-semibold text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3] hover:text-[#0d1224] hover:shadow-[0_0_20px_rgba(22,242,179,0.3)]"
+                    className="inline-flex items-center gap-2 rounded-full border border-[#16f2b3]/40 bg-[#16f2b3]/10 px-3.5 sm:px-4 py-2 font-mono text-xs font-semibold text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3] hover:text-[#0d1224] hover:shadow-[0_0_20px_rgba(22,242,179,0.3)] shrink-0"
                   >
-                    Live Demo
-                    <svg className="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <span>Live Demo</span>
+                    <svg className="size-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                     </svg>
                   </a>
@@ -259,7 +259,7 @@ export default function Projects() {
         {/* View all projects on GitHub CTA */}
         <div className="mt-14 text-center">
           <a
-            href="https://github.com/"
+            href="https://github.com/yigermaladinew97-a11y"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex max-w-full items-center justify-center gap-2.5 rounded-full border border-white/10 bg-[#101426] px-5 py-3 text-xs font-mono text-[#d3d8e8] transition-all duration-300 hover:border-[#16f2b3]/50 hover:text-[#16f2b3] hover:shadow-[0_0_25px_rgba(22,242,179,0.15)] hover:-translate-y-1 sm:px-8 sm:py-3.5 sm:text-sm"
