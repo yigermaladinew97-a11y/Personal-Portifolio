@@ -16,8 +16,7 @@ const projectsData = [
     featured: true,
     stats: { transactions: "ACID SQLite", i18n: "Amharic & EN" },
     gradient: "from-[#16f2b3]/20 via-[#0ea5e9]/15 to-[#b249f8]/10",
-    image:
-      "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+    image: "/natanim-bot-preview.svg",
   },
   {
     id: 2,
