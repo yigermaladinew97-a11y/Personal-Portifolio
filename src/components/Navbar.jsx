@@ -47,7 +47,7 @@ export default function Navbar() {
         {/* Logo */}
         <a
           href="#home"
-          className="group relative z-10 flex items-center gap-2.5 transition-transform duration-300 hover:scale-105"
+          className="group relative z-50 flex items-center gap-2.5 transition-transform duration-300 hover:scale-105"
           aria-label="YIGE Home"
         >
           <div className="relative size-10 md:size-11 overflow-hidden rounded-full ring-2 ring-[#16f2b3]/60 shadow-[0_0_15px_rgba(22,242,179,0.35)] transition-all duration-300 group-hover:ring-[#16f2b3] group-hover:shadow-[0_0_25px_rgba(22,242,179,0.6)]">
@@ -86,44 +86,66 @@ export default function Navbar() {
           </a>
         </div>
 
-        {/* Mobile Hamburger */}
+        {/* Mobile Hamburger with Frosted Glass Capsule */}
         <button
           type="button"
-          className="relative z-10 flex h-10 w-10 flex-col items-center justify-center gap-[5px] md:hidden"
+          className={`relative z-50 flex h-11 w-11 flex-col items-center justify-center gap-[5.5px] rounded-xl border transition-all duration-300 md:hidden ${
+            menuOpen
+              ? "border-[#16f2b3]/50 bg-[#101426]/80 text-[#16f2b3] shadow-[0_0_20px_rgba(22,242,179,0.3)] backdrop-blur-xl"
+              : scrolled
+              ? "border-white/10 bg-[#101426]/75 shadow-lg backdrop-blur-xl hover:border-[#16f2b3]/40"
+              : "border-white/10 bg-[#0d1224]/60 backdrop-blur-md hover:border-[#16f2b3]/40"
+          }`}
           aria-label={menuOpen ? "Close navigation" : "Open navigation"}
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen((o) => !o)}
         >
           <span
-            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${menuOpen ? "translate-y-[7px] rotate-45" : ""
-              }`}
+            className={`h-[2px] w-5 rounded-full bg-[#16f2b3] transition-all duration-300 ${
+              menuOpen ? "translate-y-[7.5px] rotate-45" : ""
+            }`}
           />
           <span
-            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${menuOpen ? "opacity-0 scale-0" : ""
-              }`}
+            className={`h-[2px] w-5 rounded-full bg-[#16f2b3] transition-all duration-300 ${
+              menuOpen ? "opacity-0 scale-0" : ""
+            }`}
           />
           <span
-            className={`h-[2px] w-6 rounded-full bg-[#16f2b3] transition-all duration-300 ${menuOpen ? "-translate-y-[7px] -rotate-45" : ""
-              }`}
+            className={`h-[2px] w-5 rounded-full bg-[#16f2b3] transition-all duration-300 ${
+              menuOpen ? "-translate-y-[7.5px] -rotate-45" : ""
+            }`}
           />
         </button>
 
-        {/* Mobile Menu Overlay */}
+        {/* Mobile Menu Overlay with Full Frosted Glass Blur */}
         <div
-          className={`fixed inset-0 z-40 bg-[#0d1224]/95 backdrop-blur-xl transition-all duration-500 md:hidden ${menuOpen
-              ? "opacity-100 pointer-events-auto"
-              : "opacity-0 pointer-events-none"
-            }`}
+          className={`fixed inset-0 z-40 transition-all duration-500 md:hidden ${
+            menuOpen
+              ? "opacity-100 pointer-events-auto backdrop-blur-2xl bg-[#0a0d1a]/80"
+              : "opacity-0 pointer-events-none backdrop-blur-none bg-transparent"
+          }`}
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setMenuOpen(false);
+          }}
         >
-          <div className="flex min-h-full flex-col items-center justify-center gap-6 overflow-y-auto px-6 py-20">
+          {/* Subtle Ambient Glowing Blobs */}
+          <div className="pointer-events-none absolute -top-20 -left-20 size-72 rounded-full bg-[#16f2b3]/15 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-20 -right-20 size-72 rounded-full bg-[#b249f8]/15 blur-3xl" />
+
+          <div
+            className="flex min-h-full flex-col items-center justify-center gap-6 overflow-y-auto px-6 py-20"
+            onClick={(e) => {
+              if (e.target === e.currentTarget) setMenuOpen(false);
+            }}
+          >
             {navLinks.map((link, index) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="group text-xl font-medium text-[#d3d8e8] transition-all duration-300 hover:text-[#16f2b3] sm:text-2xl"
+                className="group flex items-center text-xl font-medium text-[#d3d8e8] transition-all duration-300 hover:text-[#16f2b3] sm:text-2xl"
                 style={{
-                  transitionDelay: menuOpen ? `${index * 60}ms` : "0ms",
+                  transitionDelay: menuOpen ? `${index * 50}ms` : "0ms",
                   transform: menuOpen ? "translateY(0)" : "translateY(20px)",
                   opacity: menuOpen ? 1 : 0,
                 }}
@@ -137,9 +159,9 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setMenuOpen(false)}
-              className="mt-2 rounded-full border border-[#16f2b3] px-8 py-3 text-base text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3]/10 sm:text-lg"
+              className="mt-2 rounded-full border border-[#16f2b3] bg-[#16f2b3]/10 px-8 py-3 text-base font-semibold text-[#16f2b3] shadow-[0_0_20px_rgba(22,242,179,0.15)] transition-all duration-300 hover:bg-[#16f2b3] hover:text-[#0d1224] hover:shadow-[0_0_25px_rgba(22,242,179,0.4)] sm:text-lg"
               style={{
-                transitionDelay: menuOpen ? `${navLinks.length * 60}ms` : "0ms",
+                transitionDelay: menuOpen ? `${navLinks.length * 50}ms` : "0ms",
                 transform: menuOpen ? "translateY(0)" : "translateY(20px)",
                 opacity: menuOpen ? 1 : 0,
               }}
