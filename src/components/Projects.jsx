@@ -32,7 +32,7 @@ const projectsData = [
     featured: true,
     stats: { formats: "PDF/DOCX/XLSX", ai: "Gemini 2.5 Flash" },
     gradient: "from-[#0ea5e9]/20 via-[#16f2b3]/15 to-[#b249f8]/10",
-    image: "/docdiff-preview.svg",
+    image: "/docdiff-preview.jpg",
   },
   {
     id: 3,
