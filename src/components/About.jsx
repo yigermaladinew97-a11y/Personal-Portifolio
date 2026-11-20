@@ -1,26 +1,12 @@
 import portrait from "../assets/yigermal-adinew.jpg";
+import { personalData } from "../data/personalData";
 
-const personalData = {
-  description:
-    "I am a passionate and dedicated full-stack developer with a strong foundation in modern web technologies. My journey in software development started with curiosity and has evolved into a professional pursuit of building impactful digital solutions. I specialize in creating responsive, user-friendly applications using React, Next.js, Node.js, and various other cutting-edge technologies.",
-  description2:
-    "Beyond coding, I believe in continuous learning and staying updated with the latest industry trends. I enjoy solving complex problems and turning ideas into reality through clean, efficient code. When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community.",
-  details: [
-    { label: "Name", value: "Yigermal Adinew" },
-    { label: "Phone", value: "+251 900518670", href: "tel:+251900518670" },
-    { label: "Email", value: "yigermaladinew97@gmail.com", href: "mailto:yigermaladinew97@gmail.com" },
-    { label: "Address", value: "Arbaminch, Ethiopia" },
-    { label: "Nationality", value: "Ethiopian" },
-    { label: "Freelance", value: "Available", highlight: true },
-  ],
-  stats: [
-    { number: "7+", unit: "month", label: "Experience" },
-    { number: "5", label: "Projects Completed" },
-    { number: "2", label: "Happy Clients" },
-    { number: "0", label: "Awards Won" },
-  ],
-};
-
+/**
+ * Reusable Section Header Component
+ * 
+ * Used across About, Skills, Projects, Experience, Education, and Contact
+ * for consistent typography and glowing gradient underlines.
+ */
 function SectionHeader({ subtitle, title, highlightWord }) {
   const parts = title.split(highlightWord);
   return (
@@ -35,7 +21,7 @@ function SectionHeader({ subtitle, title, highlightWord }) {
         </span>
         {parts[1] || ""}
       </h2>
-      {/* Glowing underline */}
+      {/* Glowing neon underline indicator */}
       <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-[#16f2b3] to-[#b249f8] shadow-[0_0_12px_rgba(22,242,179,0.4)] sm:w-24" />
     </div>
   );
@@ -43,9 +29,17 @@ function SectionHeader({ subtitle, title, highlightWord }) {
 
 export { SectionHeader };
 
+/**
+ * About Me Component
+ * 
+ * Features:
+ * 1. Interactive Developer Profile Card with mini skill bars and status badge (Left Column)
+ * 2. Personal bio narrative, key statistics, and CV action button (Right Column)
+ */
 export default function About() {
   return (
     <section id="about" className="relative py-20 md:py-28">
+      {/* Decorative gradient section divider line */}
       <div className="section-divider mb-20" />
 
       <div className="mx-auto max-w-7xl px-5 md:px-10">
@@ -56,15 +50,15 @@ export default function About() {
         />
 
         <div className="grid gap-10 md:grid-cols-2 md:gap-16 lg:gap-20">
-          {/* ─── Left: Decorative Interactive Developer Card ─── */}
+          {/* ─── 1. Left Column: Decorative Interactive Developer Card ─── */}
           <div className="flex items-center justify-center">
             <div className="group relative w-full max-w-md">
-              {/* Glow behind - expands and intensifies on hover */}
+              {/* Dynamic ambient glow behind card */}
               <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-[#16f2b3]/25 via-[#b249f8]/20 to-[#ff6b6b]/20 opacity-40 blur-2xl transition-all duration-700 group-hover:scale-105 group-hover:opacity-80 group-hover:blur-3xl" />
 
               <div className="gradient-border relative rounded-2xl transition-all duration-500 group-hover:-translate-y-2 group-hover:shadow-[0_20px_50px_rgba(22,242,179,0.22)]">
                 <div className="overflow-hidden rounded-2xl bg-[#0a0d1a] p-5 sm:p-8">
-                  {/* Top terminal window header */}
+                  {/* Terminal Header */}
                   <div className="mb-5 flex items-center justify-between border-b border-white/5 pb-3">
                     <div className="flex items-center gap-1.5">
                       <span className="size-2.5 rounded-full bg-[#ff5f57] transition-transform duration-300 group-hover:scale-110" />
@@ -80,19 +74,19 @@ export default function About() {
                     </div>
                   </div>
 
-                  {/* Decorative code-style avatar & title */}
+                  {/* Profile Avatar & Header */}
                   <div className="space-y-4 font-mono text-sm">
                     <div className="flex items-center gap-3.5">
                       <div className="relative size-12 shrink-0 overflow-hidden rounded-full ring-2 ring-[#16f2b3]/50 transition-all duration-500 group-hover:scale-110 group-hover:ring-[#16f2b3] group-hover:shadow-[0_0_20px_rgba(22,242,179,0.6)]">
                         <img
                           src={portrait}
-                          alt="Yigermal Adinew"
+                          alt={personalData.name}
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                         />
                       </div>
                       <div>
                         <p className="text-base font-semibold text-white transition-colors duration-300 group-hover:text-[#16f2b3]">
-                          Yigermal Adinew
+                          {personalData.name}
                         </p>
                         <p className="text-xs text-[#8892b0] transition-colors duration-300 group-hover:text-white">
                           <span className="text-[#16f2b3]">@developer</span> · Full-Stack
@@ -102,7 +96,7 @@ export default function About() {
 
                     <div className="h-px bg-white/5" />
 
-                    {/* Details rows with interactive hover state */}
+                    {/* Personal Details Rows */}
                     <div className="space-y-1.5">
                       {personalData.details.map((item) => (
                         <div
@@ -134,7 +128,7 @@ export default function About() {
 
                     <div className="h-px bg-white/5" />
 
-                    {/* Mini skill bars - glows on card hover */}
+                    {/* Skill Progress Indicators */}
                     <div className="space-y-3 pt-1">
                       {[
                         { name: "Frontend (React / Next.js)", pct: 85 },
@@ -160,7 +154,7 @@ export default function About() {
                       ))}
                     </div>
 
-                    {/* Interactive footer action pill on hover */}
+                    {/* Action Link */}
                     <div className="pt-2">
                       <a
                         href="#contact"
@@ -181,7 +175,7 @@ export default function About() {
             </div>
           </div>
 
-          {/* ─── Right: Bio Text & Stats ─── */}
+          {/* ─── 2. Right Column: Bio Narratives & Metrics ─── */}
           <div className="flex flex-col justify-center">
             <h3 className="mb-4 font-display text-xl font-semibold text-white sm:text-2xl">
               A passionate developer building{" "}
@@ -196,7 +190,7 @@ export default function About() {
               {personalData.description2}
             </p>
 
-            {/* Stats Grid */}
+            {/* Career Metrics Stats Grid */}
             <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
               {personalData.stats.map((stat) => (
                 <div
@@ -218,10 +212,10 @@ export default function About() {
               ))}
             </div>
 
-            {/* Download CV button */}
+            {/* Resume / CV Call-to-Action */}
             <div className="mt-8">
               <a
-                href="#"
+                href="#contact"
                 className="inline-flex items-center gap-2 rounded-full border border-[#16f2b3]/40 px-6 py-3 text-sm text-[#16f2b3] transition-all duration-300 hover:bg-[#16f2b3]/10 hover:-translate-y-0.5"
               >
                 <svg
@@ -237,7 +231,7 @@ export default function About() {
                     d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
                   />
                 </svg>
-                Download CV
+                Contact &amp; Resume
               </a>
             </div>
           </div>
@@ -246,4 +240,3 @@ export default function About() {
     </section>
   );
 }
-

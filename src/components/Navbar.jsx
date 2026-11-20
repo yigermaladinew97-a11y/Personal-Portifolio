@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import logoImg from "../assets/logo.jpg";
 
+// Navigation routes configuration
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
@@ -10,17 +11,30 @@ const navLinks = [
   { href: "#contact", label: "Contact" },
 ];
 
+/**
+ * Navbar Component
+ * 
+ * Features:
+ * 1. Scroll-aware header with dynamic frosted glass backdrop blur
+ * 2. Responsive desktop navigation with gradient underline hover animations
+ * 3. Animated hamburger icon transitioning into a close 'X'
+ * 4. Full-screen mobile menu overlay with GPU-accelerated frosted glass blur
+ */
 export default function Navbar() {
+  // ─── 1. Component State ───
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
+  // ─── 2. Scroll Detection Effect ───
+  // Adds background blur and subtle bottom border once scrolled past 50px
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Lock body scroll when mobile menu is open
+  // ─── 3. Body Scroll Lock Effect ───
+  // Prevents background page scrolling while mobile menu overlay is active
   useEffect(() => {
     document.body.style.overflow = menuOpen ? "hidden" : "";
     return () => { document.body.style.overflow = ""; };
@@ -28,6 +42,7 @@ export default function Navbar() {
 
   return (
     <>
+      {/* ─── Main Header Bar ─── */}
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           menuOpen
@@ -37,7 +52,7 @@ export default function Navbar() {
             : "bg-transparent"
         }`}
       >
-        {/* Bottom glow line */}
+        {/* Animated bottom gradient border on scroll */}
         <div
           className={`absolute bottom-0 left-0 right-0 h-px transition-opacity duration-300 ${
             scrolled && !menuOpen ? "opacity-100" : "opacity-0"
@@ -49,7 +64,7 @@ export default function Navbar() {
         />
 
         <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:h-20 md:px-10">
-          {/* Logo */}
+          {/* Logo Brand Link */}
           <a
             href="#home"
             className="group relative z-50 flex items-center gap-2.5 transition-transform duration-300 hover:scale-105"
@@ -72,7 +87,7 @@ export default function Navbar() {
             </span>
           </a>
 
-          {/* Desktop Nav Links */}
+          {/* Desktop Navigation Links */}
           <div className="hidden items-center gap-1 md:flex">
             {navLinks.map((link) => (
               <a
@@ -92,7 +107,7 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Mobile Hamburger with Frosted Glass Capsule */}
+          {/* Mobile Hamburger Button with Frosted Capsule */}
           <button
             type="button"
             className={`relative z-50 flex h-11 w-11 flex-col items-center justify-center gap-[5.5px] rounded-xl border transition-all duration-300 md:hidden ${
@@ -106,6 +121,7 @@ export default function Navbar() {
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((o) => !o)}
           >
+            {/* 3-bar icon animating to 'X' */}
             <span
               className={`h-[2px] w-5 rounded-full bg-[#16f2b3] transition-all duration-300 ${
                 menuOpen ? "translate-y-[7.5px] rotate-45" : ""
@@ -125,7 +141,7 @@ export default function Navbar() {
         </nav>
       </header>
 
-      {/* Mobile Menu Overlay - Direct Root Sibling (outside header) to guarantee GPU backdrop-filter works on all mobile devices */}
+      {/* ─── Mobile Menu Overlay (Decoupled Sibling for GPU-accelerated blur) ─── */}
       <div
         className={`fixed inset-0 z-40 transition-all duration-500 md:hidden ${
           menuOpen
@@ -140,10 +156,11 @@ export default function Navbar() {
           if (e.target === e.currentTarget) setMenuOpen(false);
         }}
       >
-        {/* Subtle Ambient Glowing Blobs */}
+        {/* Ambient Glowing Blobs */}
         <div className="pointer-events-none absolute -top-24 -left-24 size-80 rounded-full bg-[#16f2b3]/15 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 -right-24 size-80 rounded-full bg-[#b249f8]/15 blur-3xl" />
 
+        {/* Staggered Navigation Items */}
         <div
           className="flex min-h-full flex-col items-center justify-center gap-7 overflow-y-auto px-6 py-24"
           onClick={(e) => {
@@ -168,6 +185,7 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
+
           <a
             href="#contact"
             onClick={() => setMenuOpen(false)}
@@ -185,4 +203,3 @@ export default function Navbar() {
     </>
   );
 }
-

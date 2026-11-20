@@ -1,85 +1,20 @@
 import { useState } from "react";
 import { SectionHeader } from "./About";
+import { projectsData, filterCategories } from "../data/projectsData";
 
-const projectsData = [
-  {
-    id: 1,
-    title: "Natanim Fund — Community Financial Telegram Bot",
-    category: "bots",
-    type: "FINTECH BOT & BACKEND",
-    description:
-      "A production-grade financial Telegram bot engineered for Arbaminch University Christian Students fellowship to manage monthly community fund obligations, verify CBE Bank & CBE Birr transfers, automate dual-calendar reminders, and export audit-ready CSV reports.",
-    tools: ["Node.js", "Telegraf API", "SQLite / Turso", "better-sqlite3", "node-cron", "JavaScript"],
-    role: "Lead Backend & Bot Architect",
-    code: "https://github.com/yigermaladinew97-a11y/Natanim-Fund-",
-    demo: "https://github.com/yigermaladinew97-a11y/Natanim-Fund-",
-    featured: true,
-    stats: { db: "SQLite ACID", i18n: "Amharic & EN" },
-    gradient: "from-[#16f2b3]/20 via-[#0ea5e9]/15 to-[#b249f8]/10",
-    image: "/natanim-bot-preview.svg",
-  },
-  {
-    id: 2,
-    title: "DocDiff Pro — Intelligent Document Difference Checker",
-    category: "fullstack",
-    type: "AI & FULL-STACK SAAS",
-    description:
-      "An enterprise-grade document comparison platform that analyzes lexical word-by-word diffs and semantic context across PDFs, Word, Excel, and PPTX files using Gemini 2.5 Flash AI, interactive 3D physics cards, and synchronized side-by-side redline viewing.",
-    tools: ["React", "Node.js", "Express.js", "Gemini AI", "Tailwind CSS", "Vite"],
-    role: "Lead Full-Stack Developer",
-    code: "https://github.com/yigermaladinew97-a11y/Document-Difference-checker",
-    demo: "https://github.com/yigermaladinew97-a11y/Document-Difference-checker",
-    featured: true,
-    stats: { formats: "PDF/DOCX/XLSX", ai: "Gemini 2.5 Flash" },
-    gradient: "from-[#0ea5e9]/20 via-[#16f2b3]/15 to-[#b249f8]/10",
-    image: "/docdiff-preview.jpg",
-  },
-  {
-    id: 3,
-    title: "CryptoPulse — Real-Time Market Terminal",
-    category: "frontend",
-    type: "FINTECH DASHBOARD",
-    description:
-      "High-frequency cryptocurrency market tracker displaying streaming order books, Candlestick charting, portfolio balancing algorithms, and instant trade alerts via WebSockets.",
-    tools: ["React", "TypeScript", "Tailwind CSS", "Chart.js", "REST APIs"],
-    role: "Frontend Specialist",
-    code: "https://github.com/",
-    demo: "https://cryptopulse.example.com",
-    featured: false,
-    stats: { pairs: "500+", uptime: "99.9%" },
-    gradient: "from-[#0ea5e9]/20 via-[#16f2b3]/15 to-[#b249f8]/10",
-    image:
-      "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1200&q=80",
-  },
-  {
-    id: 4,
-    title: "ShopSphere — Modern E-Commerce Storefront",
-    category: "fullstack",
-    type: "E-COMMERCE SUITE",
-    description:
-      "Fast, responsive e-commerce web application with sub-second page transitions, full shopping cart management, product filtering, and an intuitive customer checkout experience.",
-    tools: ["Next.js", "React", "Express.js", "MongoDB", "Tailwind CSS", "Stripe API"],
-    role: "Full-Stack Developer",
-    code: "https://github.com/",
-    demo: "https://shopsphere.example.com",
-    featured: false,
-    stats: { orders: "25k+", rating: "4.9★" },
-    gradient: "from-[#ff6b6b]/20 via-[#b249f8]/15 to-[#16f2b3]/10",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=1200&q=80",
-  },
-];
-
-const filterCategories = [
-  { id: "all", label: "All Projects" },
-  { id: "fullstack", label: "Full Stack" },
-  { id: "frontend", label: "Frontend" },
-  { id: "bots", label: "TG Bots" },
-];
-
+/**
+ * Projects Component
+ * 
+ * Displays featured projects with:
+ * 1. Category filtering (All, Full Stack, Frontend, TG Bots)
+ * 2. Fully responsive grid (1-column on mobile, 2-column on tablet/desktop)
+ * 3. Terminal-style browser mockups with real project previews
+ */
 export default function Projects() {
+  // ─── 1. State: Active Category Filter ───
   const [activeFilter, setActiveFilter] = useState("all");
 
+  // Dynamically filter projects based on user selection
   const filteredProjects =
     activeFilter === "all"
       ? projectsData
@@ -87,16 +22,18 @@ export default function Projects() {
 
   return (
     <section id="projects" className="relative w-full max-w-full overflow-hidden py-20 md:py-28">
+      {/* Decorative gradient divider line */}
       <div className="section-divider mb-20" />
 
       <div className="mx-auto w-full max-w-7xl min-w-0 px-3.5 sm:px-6 md:px-10">
+        {/* Section Header */}
         <SectionHeader
           subtitle="// WHAT I'VE BUILT"
           title="Featured Projects"
           highlightWord="Projects"
         />
 
-        {/* ─── Filter Tabs ─── */}
+        {/* ─── 2. Filter Category Pills ─── */}
         <div className="mb-12 flex flex-wrap items-center justify-center gap-2">
           {filterCategories.map((tab) => (
             <button
@@ -113,7 +50,7 @@ export default function Projects() {
           ))}
         </div>
 
-        {/* ─── Projects Grid (1 col on mobile, 2 cols on tablet & desktop) ─── */}
+        {/* ─── 3. Projects Grid (1-col mobile, 2-col tablet & desktop) ─── */}
         <div className="grid w-full min-w-0 max-w-full grid-cols-1 gap-6 md:grid-cols-2 md:gap-6 lg:gap-8">
           {filteredProjects.map((project, index) => (
             <div
@@ -122,7 +59,7 @@ export default function Projects() {
             >
               <div className="flex h-full w-full min-w-0 max-w-full flex-col justify-between rounded-2xl bg-[#0a0d1a] p-3.5 sm:p-5 md:p-6 lg:p-7 overflow-hidden">
                 <div className="min-w-0">
-                  {/* Top bar with terminal dots & project tag */}
+                  {/* Card Header: Terminal Dots & Project Type Badge */}
                   <div className="flex items-center justify-between border-b border-white/5 pb-3 gap-2 min-w-0">
                     <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
                       <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
@@ -140,7 +77,7 @@ export default function Projects() {
                     </span>
                   </div>
 
-                  {/* Title & Role */}
+                  {/* Project Title & Engineering Role */}
                   <div className="mt-4 min-w-0">
                     <h3 className="font-display text-base sm:text-lg md:text-xl lg:text-2xl font-bold text-white transition-colors duration-300 group-hover:text-[#16f2b3] leading-snug break-words">
                       {project.title}
@@ -150,9 +87,9 @@ export default function Projects() {
                     </p>
                   </div>
 
-                  {/* Project Screenshot / Mockup Frame */}
+                  {/* Simulated Browser Frame with Live Screenshot */}
                   <div className="relative mt-4 w-full min-w-0 max-w-full overflow-hidden rounded-xl border border-white/10 bg-[#0d1224] transition-all duration-500 group-hover:border-[#16f2b3]/40 group-hover:shadow-[0_12px_30px_rgba(22,242,179,0.12)]">
-                    {/* Simulated Browser Bar */}
+                    {/* Browser Address Bar */}
                     <div className="flex items-center justify-between gap-1.5 sm:gap-2 border-b border-white/5 bg-[#101426]/90 px-2.5 sm:px-3 py-2 backdrop-blur-md min-w-0">
                       <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
                         <span className="size-1.5 sm:size-2 rounded-full bg-[#ff5f57]/80" />
@@ -168,7 +105,7 @@ export default function Projects() {
                       </div>
                     </div>
 
-                    {/* Image with zoom effect */}
+                    {/* Preview Image with Hover Zoom Effect */}
                     <div className="relative aspect-[16/10] w-full min-w-0 max-w-full overflow-hidden bg-[#0d1224]">
                       <img
                         src={project.image}
@@ -176,10 +113,9 @@ export default function Projects() {
                         loading="lazy"
                         className="h-full w-full max-w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-105"
                       />
-                      {/* Gradient overlay on bottom */}
                       <div className="absolute inset-0 bg-gradient-to-t from-[#0a0d1a] via-transparent to-transparent opacity-60" />
 
-                      {/* Floating quick preview button on hover */}
+                      {/* Floating Quick Action Button on Hover */}
                       <div className="absolute inset-0 flex items-center justify-center opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:opacity-100">
                         <a
                           href={project.demo}
@@ -195,7 +131,7 @@ export default function Projects() {
                       </div>
                     </div>
 
-                    {/* Stats footer bar (stacks on mobile, row on tablet/desktop) */}
+                    {/* Technical Stats Footer Bar (Responsive Stack on Mobile) */}
                     <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 border-t border-white/5 bg-[#101426]/70 px-3 py-2 font-mono text-[10px] sm:text-[11px] text-[#8892b0]">
                       <span className="text-[#16f2b3] shrink-0 font-medium">✓ Production Ready</span>
                       <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
@@ -208,12 +144,12 @@ export default function Projects() {
                     </div>
                   </div>
 
-                  {/* Description */}
+                  {/* Project Summary Description */}
                   <p className="mt-4 text-xs sm:text-sm leading-relaxed text-[#8892b0] break-words">
                     {project.description}
                   </p>
 
-                  {/* Tech Stack Tags */}
+                  {/* Technology Stack Tags */}
                   <div className="mt-4 flex flex-wrap gap-1.5 sm:gap-2">
                     {project.tools.map((tech) => (
                       <span
@@ -226,7 +162,7 @@ export default function Projects() {
                   </div>
                 </div>
 
-                {/* Bottom Action Links */}
+                {/* ─── 4. Card Bottom Links: Source Code & Demo ─── */}
                 <div className="mt-6 flex items-center justify-between gap-2 border-t border-white/5 pt-4">
                   <a
                     href={project.code}
@@ -257,7 +193,7 @@ export default function Projects() {
           ))}
         </div>
 
-        {/* View all projects on GitHub CTA */}
+        {/* View More on GitHub Call-to-Action */}
         <div className="mt-14 text-center">
           <a
             href="https://github.com/yigermaladinew97-a11y"
@@ -275,4 +211,3 @@ export default function Projects() {
     </section>
   );
 }
-
