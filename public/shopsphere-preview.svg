@@ -237,7 +237,7 @@
   <g transform="translate(36, 336)">
     <!-- Section Title -->
     <text x="0" y="24" fill="#ffffff" font-size="19" font-weight="800" class="sans" letter-spacing="-0.3">
-      Featured Tech & Workspace Essentials
+      Featured Tech &amp; Workspace Essentials
     </text>
     <text x="375" y="23" fill="#8892b0" font-size="12" class="sans">
       (Showing 1–3 of 84 verified items)
@@ -532,7 +532,7 @@
 
       <!-- Product Title -->
       <text x="0" y="38" fill="#ffffff" font-size="16" font-weight="800" class="sans">
-        Horizon 34" Curved OLED (175Hz)
+        Horizon 34&quot; Curved OLED (175Hz)
       </text>
 
       <!-- Specifications Chips -->
