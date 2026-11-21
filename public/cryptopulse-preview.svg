@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="cryptoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a13" />
+      <stop offset="50%" stop-color="#0c1222" />
+      <stop offset="100%" stop-color="#060912" />
+    </linearGradient>
+
+    <!-- Header Gradient -->
+    <linearGradient id="cryptoHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#141e38" />
+    </linearGradient>
+
+    <!-- Neon Gradients -->
+    <linearGradient id="neonGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16f2b3" />
+      <stop offset="100%" stop-color="#00d2ff" />
+    </linearGradient>
+
+    <linearGradient id="neonRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff5f57" />
+      <stop offset="100%" stop-color="#ff2a5f" />
+    </linearGradient>
+
+    <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#16f2b3" />
+    </linearGradient>
+
+    <linearGradient id="chartAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16f2b3" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#16f2b3" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="shadowDark" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+
+    <filter id="pulseGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#16f2b3" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <!-- Deep Dark Base -->
+  <rect width="1280" height="800" fill="url(#cryptoBg)" />
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="180" r="190" fill="#0ea5e9" opacity="0.05" />
+  <circle cx="1060" cy="400" r="220" fill="#16f2b3" opacity="0.06" />
+
+  <!-- ─── 1. TOP TERMINAL NAVBAR ─── -->
+  <g transform="translate(32, 20)">
+    <rect width="1216" height="64" rx="12" fill="url(#cryptoHeader)" stroke="#1e293b" stroke-width="1.2" filter="url(#shadowDark)" />
+
+    <!-- Terminal Brand -->
+    <g transform="translate(20, 16)">
+      <circle cx="16" cy="16" r="16" fill="url(#neonCyan)" />
+      <path d="M11 20l4-8 3 5 4-7" fill="none" stroke="#070a13" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="44" y="22" fill="#ffffff" font-size="18" font-weight="900" class="sans" letter-spacing="-0.3">
+        Crypto<tspan fill="#16f2b3">Pulse</tspan>
+      </text>
+      <text x="148" y="14" fill="#0ea5e9" font-size="9" font-weight="700" class="mono">TERMINAL PRO</text>
+    </g>
+
+    <!-- Active WebSocket Health -->
+    <g transform="translate(260, 20)">
+      <rect width="186" height="26" rx="13" fill="#0b1322" stroke="#1d2e4a" stroke-width="1" />
+      <circle cx="14" cy="13" r="4" fill="#16f2b3" filter="url(#pulseGlow)" />
+      <text x="26" y="17" fill="#16f2b3" font-size="10.5" font-weight="700" class="mono">
+        WS: 8ms • FEED ACTIVE
+      </text>
+    </g>
+
+    <!-- Quick Market Tickers -->
+    <g transform="translate(470, 20)">
+      <!-- BTC -->
+      <text x="0" y="17" fill="#8892b0" font-size="11" font-weight="600" class="mono">BTC/USD</text>
+      <text x="60" y="17" fill="#ffffff" font-size="11" font-weight="800" class="mono">$94,280.50</text>
+      <text x="145" y="17" fill="#16f2b3" font-size="10.5" font-weight="700" class="mono">+5.24%</text>
+
+      <!-- ETH -->
+      <text x="215" y="17" fill="#8892b0" font-size="11" font-weight="600" class="mono">ETH/USD</text>
+      <text x="275" y="17" fill="#ffffff" font-size="11" font-weight="800" class="mono">$3,480.10</text>
+      <text x="350" y="17" fill="#16f2b3" font-size="10.5" font-weight="700" class="mono">+3.81%</text>
+
+      <!-- SOL -->
+      <text x="415" y="17" fill="#8892b0" font-size="11" font-weight="600" class="mono">SOL/USD</text>
+      <text x="475" y="17" fill="#ffffff" font-size="11" font-weight="800" class="mono">$198.40</text>
+      <text x="540" y="17" fill="#16f2b3" font-size="10.5" font-weight="700" class="mono">+8.92%</text>
+    </g>
+
+    <!-- User / System Indicators -->
+    <g transform="translate(1080, 18)">
+      <rect width="116" height="28" rx="14" fill="#16f2b3" fill-opacity="0.1" stroke="#16f2b3" stroke-width="1" />
+      <text x="58" y="18" fill="#16f2b3" font-size="11" font-weight="800" text-anchor="middle" class="mono">LIVE 24H: $4.8B</text>
+    </g>
+  </g>
+
+  <!-- ─── 2. MAIN TRADING TERMINAL GRID ─── -->
+  <!-- Left Side: Interactive Candlestick Chart Window -->
+  <g transform="translate(32, 98)">
+    <rect width="840" height="674" rx="14" fill="#0b101c" stroke="#1b253b" stroke-width="1.2" filter="url(#shadowDark)" />
+
+    <!-- Chart Control Header -->
+    <g transform="translate(20, 16)">
+      <!-- Pair Headline -->
+      <text x="0" y="24" fill="#ffffff" font-size="22" font-weight="900" class="mono">BTC / USDT</text>
+      <text x="145" y="24" fill="#16f2b3" font-size="22" font-weight="900" class="mono">$94,280.50</text>
+      <text x="315" y="23" fill="#16f2b3" font-size="12" font-weight="700" class="mono">+4,690.50 (+5.24%) 24h</text>
+
+      <!-- Timeframe Buttons -->
+      <g transform="translate(540, 4)">
+        <rect width="36" height="24" rx="6" fill="#1b253b" />
+        <text x="18" y="16" fill="#8892b0" font-size="11" text-anchor="middle" class="mono">1m</text>
+
+        <rect x="42" width="36" height="24" rx="6" fill="#1b253b" />
+        <text x="60" y="16" fill="#8892b0" font-size="11" text-anchor="middle" class="mono">5m</text>
+
+        <rect x="84" width="36" height="24" rx="6" fill="#1b253b" />
+        <text x="102" y="16" fill="#8892b0" font-size="11" text-anchor="middle" class="mono">15m</text>
+
+        <rect x="126" width="36" height="24" rx="6" fill="#16f2b3" />
+        <text x="144" y="16" fill="#070a13" font-size="11" font-weight="800" text-anchor="middle" class="mono">1H</text>
+
+        <rect x="168" width="36" height="24" rx="6" fill="#1b253b" />
+        <text x="186" y="16" fill="#8892b0" font-size="11" text-anchor="middle" class="mono">4H</text>
+
+        <rect x="210" width="36" height="24" rx="6" fill="#1b253b" />
+        <text x="228" y="16" fill="#8892b0" font-size="11" text-anchor="middle" class="mono">1D</text>
+      </g>
+    </g>
+
+    <!-- Indicator Ribbon -->
+    <g transform="translate(20, 54)">
+      <text x="0" y="12" fill="#0ea5e9" font-size="11" font-weight="700" class="mono">EMA(20): 93,450.0</text>
+      <text x="140" y="12" fill="#b249f8" font-size="11" font-weight="700" class="mono">EMA(50): 91,220.0</text>
+      <text x="280" y="12" fill="#f59e0b" font-size="11" font-weight="700" class="mono">RSI(14): 64.2 [BULLISH]</text>
+      <text x="450" y="12" fill="#8892b0" font-size="11" class="mono">VOL 24H: 42,918 BTC</text>
+    </g>
+
+    <!-- Candlestick Chart SVG Canvas Area -->
+    <g transform="translate(20, 80)">
+      <!-- Chart Grid Lines -->
+      <g stroke="#172236" stroke-width="1" stroke-dasharray="4,4">
+        <line x1="0" y1="50" x2="740" y2="50" />
+        <line x1="0" y1="120" x2="740" y2="120" />
+        <line x1="0" y1="190" x2="740" y2="190" />
+        <line x1="0" y1="260" x2="740" y2="260" />
+        <line x1="0" y1="330" x2="740" y2="330" />
+        <line x1="0" y1="400" x2="740" y2="400" />
+      </g>
+
+      <!-- Right Axis Price Labels -->
+      <g fill="#64748b" font-size="11" class="mono" text-anchor="start">
+        <text x="750" y="54">$96,000</text>
+        <text x="750" y="124">$94,000</text>
+        <text x="750" y="194">$92,000</text>
+        <text x="750" y="264">$90,000</text>
+        <text x="750" y="334">$88,000</text>
+        <text x="750" y="404">$86,000</text>
+      </g>
+
+      <!-- Current Price Cursor Line -->
+      <line x1="0" y1="118" x2="740" y2="118" stroke="#16f2b3" stroke-width="1.2" stroke-dasharray="2,2" />
+      <rect x="744" y="106" width="68" height="22" rx="4" fill="#16f2b3" />
+      <text x="778" y="121" fill="#070a13" font-size="10.5" font-weight="900" text-anchor="middle" class="mono">$94,280</text>
+
+      <!-- Gradient Area Under Curve -->
+      <path d="M 20 380 L 60 360 L 100 370 L 140 330 L 180 310 L 220 340 L 260 290 L 300 270 L 340 280 L 380 240 L 420 210 L 460 230 L 500 180 L 540 160 L 580 170 L 620 130 L 660 140 L 700 118 L 700 440 L 20 440 Z" fill="url(#chartAreaGrad)" />
+
+      <!-- Smooth EMA 20 Line -->
+      <path d="M 20 380 Q 100 350, 180 315 T 340 275 T 500 185 T 700 120" fill="none" stroke="#0ea5e9" stroke-width="2.5" />
+      <!-- Smooth EMA 50 Line -->
+      <path d="M 20 410 Q 120 390, 220 360 T 440 280 T 700 170" fill="none" stroke="#b249f8" stroke-width="2" />
+
+      <!-- Rendered Candlesticks (Green & Red with wicks) -->
+      <!-- Candle 1 (Green) -->
+      <line x1="40" y1="350" x2="40" y2="395" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="34" y="360" width="12" height="25" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 2 (Green) -->
+      <line x1="75" y1="335" x2="75" y2="380" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="69" y="345" width="12" height="25" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 3 (Red Dip) -->
+      <line x1="110" y1="330" x2="110" y2="385" stroke="#ff5f57" stroke-width="1.5" />
+      <rect x="104" y="340" width="12" height="30" rx="1.5" fill="#ff5f57" />
+
+      <!-- Candle 4 (Green Surge) -->
+      <line x1="145" y1="305" x2="145" y2="355" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="139" y="315" width="12" height="35" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 5 (Green) -->
+      <line x1="180" y1="285" x2="180" y2="330" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="174" y="295" width="12" height="28" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 6 (Red Consolidation) -->
+      <line x1="215" y1="290" x2="215" y2="340" stroke="#ff5f57" stroke-width="1.5" />
+      <rect x="209" y="300" width="12" height="26" rx="1.5" fill="#ff5f57" />
+
+      <!-- Candle 7 (Green Breakout) -->
+      <line x1="250" y1="260" x2="250" y2="315" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="244" y="270" width="12" height="38" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 8 (Green) -->
+      <line x1="285" y1="245" x2="285" y2="290" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="279" y="255" width="12" height="25" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 9 (Red Minor pullback) -->
+      <line x1="320" y1="250" x2="320" y2="300" stroke="#ff5f57" stroke-width="1.5" />
+      <rect x="314" y="260" width="12" height="25" rx="1.5" fill="#ff5f57" />
+
+      <!-- Candle 10 (Green Push) -->
+      <line x1="355" y1="220" x2="355" y2="275" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="349" y="230" width="12" height="36" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 11 (Green) -->
+      <line x1="390" y1="195" x2="390" y2="245" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="384" y="205" width="12" height="32" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 12 (Red Shakeout) -->
+      <line x1="425" y1="200" x2="425" y2="260" stroke="#ff5f57" stroke-width="1.5" />
+      <rect x="419" y="215" width="12" height="32" rx="1.5" fill="#ff5f57" />
+
+      <!-- Candle 13 (Green Impulse) -->
+      <line x1="460" y1="165" x2="460" y2="225" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="454" y="175" width="12" height="42" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 14 (Green) -->
+      <line x1="495" y1="145" x2="495" y2="195" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="489" y="155" width="12" height="30" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 15 (Red wick test) -->
+      <line x1="530" y1="150" x2="530" y2="205" stroke="#ff5f57" stroke-width="1.5" />
+      <rect x="524" y="160" width="12" height="28" rx="1.5" fill="#ff5f57" />
+
+      <!-- Candle 16 (Green Rally) -->
+      <line x1="565" y1="120" x2="565" y2="175" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="559" y="130" width="12" height="38" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 17 (Red consolidation) -->
+      <line x1="600" y1="125" x2="600" y2="170" stroke="#ff5f57" stroke-width="1.5" />
+      <rect x="594" y="135" width="12" height="24" rx="1.5" fill="#ff5f57" />
+
+      <!-- Candle 18 (Green ATH Push) -->
+      <line x1="635" y1="100" x2="635" y2="155" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="629" y="112" width="12" height="35" rx="1.5" fill="#16f2b3" />
+
+      <!-- Candle 19 (Green Live bar) -->
+      <line x1="670" y1="95" x2="670" y2="140" stroke="#16f2b3" stroke-width="1.5" />
+      <rect x="664" y="105" width="12" height="25" rx="1.5" fill="#16f2b3" />
+
+      <!-- Bottom Volume Bar Histogram -->
+      <g transform="translate(0, 460)">
+        <rect x="34" y="20" width="12" height="40" rx="1.5" fill="#16f2b3" opacity="0.6" />
+        <rect x="69" y="15" width="12" height="45" rx="1.5" fill="#16f2b3" opacity="0.6" />
+        <rect x="104" y="30" width="12" height="30" rx="1.5" fill="#ff5f57" opacity="0.6" />
+        <rect x="139" y="8" width="12" height="52" rx="1.5" fill="#16f2b3" opacity="0.7" />
+        <rect x="174" y="24" width="12" height="36" rx="1.5" fill="#16f2b3" opacity="0.6" />
+        <rect x="209" y="35" width="12" height="25" rx="1.5" fill="#ff5f57" opacity="0.6" />
+        <rect x="244" y="5" width="12" height="55" rx="1.5" fill="#16f2b3" opacity="0.8" />
+        <rect x="279" y="18" width="12" height="42" rx="1.5" fill="#16f2b3" opacity="0.6" />
+        <rect x="314" y="32" width="12" height="28" rx="1.5" fill="#ff5f57" opacity="0.6" />
+        <rect x="349" y="10" width="12" height="50" rx="1.5" fill="#16f2b3" opacity="0.7" />
+        <rect x="384" y="14" width="12" height="46" rx="1.5" fill="#16f2b3" opacity="0.6" />
+        <rect x="419" y="28" width="12" height="32" rx="1.5" fill="#ff5f57" opacity="0.6" />
+        <rect x="454" y="4" width="12" height="56" rx="1.5" fill="#16f2b3" opacity="0.8" />
+        <rect x="489" y="16" width="12" height="44" rx="1.5" fill="#16f2b3" opacity="0.6" />
+        <rect x="524" y="30" width="12" height="30" rx="1.5" fill="#ff5f57" opacity="0.6" />
+        <rect x="559" y="8" width="12" height="52" rx="1.5" fill="#16f2b3" opacity="0.7" />
+        <rect x="594" y="25" width="12" height="35" rx="1.5" fill="#ff5f57" opacity="0.6" />
+        <rect x="629" y="2" width="12" height="58" rx="1.5" fill="#16f2b3" opacity="0.9" />
+        <rect x="664" y="10" width="12" height="50" rx="1.5" fill="#16f2b3" opacity="0.8" />
+      </g>
+    </g>
+
+    <!-- Chart Bottom Status Bar -->
+    <g transform="translate(20, 638)">
+      <line x1="0" y1="0" x2="800" y2="0" stroke="#172236" stroke-width="1" />
+      <text x="0" y="22" fill="#8892b0" font-size="11" class="mono">
+        HIGH: <tspan fill="#ffffff" font-weight="700">$94,820</tspan> • LOW: <tspan fill="#ffffff" font-weight="700">$89,210</tspan> • 24H VWAP: <tspan fill="#16f2b3" font-weight="700">$92,840</tspan>
+      </text>
+      <text x="800" y="22" fill="#0ea5e9" font-size="11" text-anchor="end" class="mono">
+        Algorithm: OrderBook V3 Engine
+      </text>
+    </g>
+  </g>
+
+  <!-- Right Side: Order Book & Rapid Execution Terminal -->
+  <g transform="translate(890, 98)">
+    <!-- ─── Order Book Window ─── -->
+    <rect width="358" height="420" rx="14" fill="#0b101c" stroke="#1b253b" stroke-width="1.2" filter="url(#shadowDark)" />
+
+    <!-- Order Book Header -->
+    <g transform="translate(18, 16)">
+      <text x="0" y="16" fill="#ffffff" font-size="15" font-weight="800" class="sans">
+        Order Book (L2 Depth)
+      </text>
+      <rect x="250" y="2" width="70" height="20" rx="4" fill="#16f2b3" fill-opacity="0.1" />
+      <text x="285" y="16" fill="#16f2b3" font-size="10" font-weight="800" text-anchor="middle" class="mono">0.01 SPREAD</text>
+    </g>
+
+    <!-- Column Labels -->
+    <g transform="translate(18, 52)" fill="#64748b" font-size="10.5" font-weight="700" class="mono">
+      <text x="0" y="0">PRICE (USDT)</text>
+      <text x="130" y="0">SIZE (BTC)</text>
+      <text x="320" y="0" text-anchor="end">TOTAL ($)</text>
+    </g>
+
+    <!-- Ask Rows (Red - Selling) -->
+    <g transform="translate(18, 68)" font-size="11" font-weight="700" class="mono">
+      <rect x="0" y="0" width="320" height="20" fill="#ff5f57" fill-opacity="0.12" rx="2" />
+      <text x="0" y="15" fill="#ff5f57">94,310.00</text>
+      <text x="130" y="15" fill="#d3d8e8">1.842</text>
+      <text x="320" y="15" fill="#8892b0" text-anchor="end">173.7k</text>
+
+      <rect x="0" y="24" width="260" height="20" fill="#ff5f57" fill-opacity="0.09" rx="2" />
+      <text x="0" y="39" fill="#ff5f57">94,305.50</text>
+      <text x="130" y="39" fill="#d3d8e8">3.120</text>
+      <text x="320" y="39" fill="#8892b0" text-anchor="end">294.2k</text>
+
+      <rect x="0" y="48" width="180" height="20" fill="#ff5f57" fill-opacity="0.07" rx="2" />
+      <text x="0" y="63" fill="#ff5f57">94,298.00</text>
+      <text x="130" y="63" fill="#d3d8e8">0.985</text>
+      <text x="320" y="63" fill="#8892b0" text-anchor="end">92.8k</text>
+
+      <rect x="0" y="72" width="140" height="20" fill="#ff5f57" fill-opacity="0.05" rx="2" />
+      <text x="0" y="87" fill="#ff5f57">94,290.00</text>
+      <text x="130" y="87" fill="#d3d8e8">2.410</text>
+      <text x="320" y="87" fill="#8892b0" text-anchor="end">227.2k</text>
+    </g>
+
+    <!-- Mid-market Spread Divider -->
+    <g transform="translate(18, 185)">
+      <rect width="322" height="34" rx="8" fill="#131b2e" stroke="#1d2e4a" stroke-width="1" />
+      <text x="16" y="22" fill="#16f2b3" font-size="15" font-weight="900" class="mono">
+        $94,280.50
+      </text>
+      <text x="306" y="22" fill="#8892b0" font-size="11" font-weight="700" text-anchor="end" class="mono">
+        Spread: $0.50 (0.001%)
+      </text>
+    </g>
+
+    <!-- Bid Rows (Green - Buying) -->
+    <g transform="translate(18, 235)" font-size="11" font-weight="700" class="mono">
+      <rect x="0" y="0" width="190" height="20" fill="#16f2b3" fill-opacity="0.08" rx="2" />
+      <text x="0" y="15" fill="#16f2b3">94,280.00</text>
+      <text x="130" y="15" fill="#d3d8e8">4.520</text>
+      <text x="320" y="15" fill="#8892b0" text-anchor="end">426.1k</text>
+
+      <rect x="0" y="24" width="240" height="20" fill="#16f2b3" fill-opacity="0.10" rx="2" />
+      <text x="0" y="39" fill="#16f2b3">94,275.50</text>
+      <text x="130" y="39" fill="#d3d8e8">6.812</text>
+      <text x="320" y="39" fill="#8892b0" text-anchor="end">642.2k</text>
+
+      <rect x="0" y="48" width="310" height="20" fill="#16f2b3" fill-opacity="0.14" rx="2" />
+      <text x="0" y="63" fill="#16f2b3">94,270.00</text>
+      <text x="130" y="63" fill="#d3d8e8">9.450</text>
+      <text x="320" y="63" fill="#8892b0" text-anchor="end">890.8k</text>
+
+      <rect x="0" y="72" width="160" height="20" fill="#16f2b3" fill-opacity="0.07" rx="2" />
+      <text x="0" y="87" fill="#16f2b3">94,265.00</text>
+      <text x="130" y="87" fill="#d3d8e8">3.200</text>
+      <text x="320" y="87" fill="#8892b0" text-anchor="end">301.6k</text>
+    </g>
+
+    <!-- Depth Bar Ratio -->
+    <g transform="translate(18, 385)">
+      <rect width="210" height="6" rx="3" fill="#16f2b3" />
+      <rect x="214" width="108" height="6" rx="3" fill="#ff5f57" />
+      <text x="0" y="20" fill="#16f2b3" font-size="10" font-weight="700" class="mono">66% BUY PRESSURE</text>
+      <text x="322" y="20" fill="#ff5f57" font-size="10" font-weight="700" text-anchor="end" class="mono">34% SELL</text>
+    </g>
+
+    <!-- ─── Rapid Execution / Swap Terminal ─── -->
+    <g transform="translate(0, 436)">
+      <rect width="358" height="238" rx="14" fill="#0b101c" stroke="#1b253b" stroke-width="1.2" filter="url(#shadowDark)" />
+
+      <g transform="translate(18, 16)">
+        <text x="0" y="16" fill="#ffffff" font-size="14" font-weight="800" class="sans">Rapid Order Execution</text>
+        
+        <!-- Buy / Sell Toggle -->
+        <g transform="translate(0, 32)">
+          <rect width="156" height="32" rx="8" fill="#16f2b3" />
+          <text x="78" y="21" fill="#070a13" font-size="12" font-weight="900" text-anchor="middle" class="mono">BUY BTC</text>
+
+          <rect x="166" width="156" height="32" rx="8" fill="#141c2c" stroke="#23354e" stroke-width="1" />
+          <text x="244" y="21" fill="#8892b0" font-size="12" font-weight="700" text-anchor="middle" class="mono">SELL BTC</text>
+        </g>
+
+        <!-- Order Input -->
+        <g transform="translate(0, 78)">
+          <rect width="322" height="38" rx="8" fill="#060913" stroke="#1f2d47" stroke-width="1" />
+          <text x="14" y="24" fill="#8892b0" font-size="11" class="mono">AMOUNT</text>
+          <text x="250" y="24" fill="#ffffff" font-size="13" font-weight="800" text-anchor="end" class="mono">0.50</text>
+          <text x="308" y="24" fill="#16f2b3" font-size="11" font-weight="700" text-anchor="end" class="mono">BTC</text>
+        </g>
+
+        <!-- Order Total & Fees -->
+        <g transform="translate(0, 130)" fill="#8892b0" font-size="11" class="mono">
+          <text x="0" y="0">Order Est:</text>
+          <text x="322" y="0" fill="#ffffff" font-weight="800" text-anchor="end">$47,140.25</text>
+          <text x="0" y="18">Taker Fee (0.04%):</text>
+          <text x="322" y="18" fill="#16f2b3" text-anchor="end">-$18.85</text>
+        </g>
+
+        <!-- Execute Button -->
+        <g transform="translate(0, 164)">
+          <rect width="322" height="40" rx="20" fill="url(#neonGreen)" filter="url(#pulseGlow)" />
+          <text x="161" y="25" fill="#070a13" font-size="13" font-weight="900" text-anchor="middle" class="sans">
+            ⚡ Place Instant Limit Order
+          </text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -51,8 +51,7 @@ export const projectsData = [
     featured: false,
     stats: { pairs: "500+", uptime: "99.9%" },
     gradient: "from-[#0ea5e9]/20 via-[#16f2b3]/15 to-[#b249f8]/10",
-    image:
-      "https://images.unsplash.com/photo-1642543492481-44e81e3914a7?auto=format&fit=crop&w=1200&q=80",
+    image: "/cryptopulse-preview.svg",
   },
   {
     id: 4,
@@ -68,8 +67,7 @@ export const projectsData = [
     featured: false,
     stats: { orders: "25k+", rating: "4.9★" },
     gradient: "from-[#ff6b6b]/20 via-[#b249f8]/15 to-[#16f2b3]/10",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0a67c5574f73?auto=format&fit=crop&w=1200&q=80",
+    image: "/shopsphere-preview.svg",
   },
 ];
 

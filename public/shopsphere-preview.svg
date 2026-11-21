@@ -1,0 +1,604 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0d18" />
+      <stop offset="50%" stop-color="#0f1629" />
+      <stop offset="100%" stop-color="#090c16" />
+    </linearGradient>
+
+    <!-- Header Gradient -->
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#11182c" />
+      <stop offset="100%" stop-color="#16223b" />
+    </linearGradient>
+
+    <!-- Hero Banner Gradient -->
+    <linearGradient id="heroBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1c36" />
+      <stop offset="40%" stop-color="#152342" />
+      <stop offset="100%" stop-color="#0f2b38" />
+    </linearGradient>
+
+    <!-- Accent Neon Gradients -->
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d6d" />
+      <stop offset="100%" stop-color="#ff758f" />
+    </linearGradient>
+
+    <linearGradient id="mintGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16f2b3" />
+      <stop offset="100%" stop-color="#00d2ff" />
+    </linearGradient>
+
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b249f8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+
+    <!-- Card Background Gradient -->
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131b2e" />
+      <stop offset="100%" stop-color="#0c1220" />
+    </linearGradient>
+
+    <!-- Product Image Placeholder Gradient -->
+    <linearGradient id="prodThumbGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2541" />
+      <stop offset="100%" stop-color="#0b132b" />
+    </linearGradient>
+
+    <linearGradient id="prodThumbGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a1b3d" />
+      <stop offset="100%" stop-color="#131224" />
+    </linearGradient>
+
+    <linearGradient id="prodThumbGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#182c2b" />
+      <stop offset="100%" stop-color="#0a1918" />
+    </linearGradient>
+
+    <!-- Soft Drop Shadows -->
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+
+    <filter id="glowMint" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#16f2b3" flood-opacity="0.4" />
+    </filter>
+
+    <filter id="glowCoral" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#ff4d6d" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+
+  <!-- Base Dark Canvas -->
+  <rect width="1280" height="800" fill="url(#bgGrad)" />
+
+  <!-- Ambient Glow Blobs -->
+  <circle cx="160" cy="120" r="180" fill="#ff4d6d" opacity="0.06" />
+  <circle cx="1120" cy="300" r="240" fill="#16f2b3" opacity="0.06" />
+  <circle cx="640" cy="650" r="280" fill="#b249f8" opacity="0.05" />
+
+  <!-- Background Isometric Grid Pattern -->
+  <g stroke="#ffffff" stroke-opacity="0.02" stroke-width="1">
+    <line x1="0" y1="100" x2="1280" y2="100" />
+    <line x1="0" y1="200" x2="1280" y2="200" />
+    <line x1="0" y1="360" x2="1280" y2="360" />
+    <line x1="0" y1="520" x2="1280" y2="520" />
+    <line x1="0" y1="680" x2="1280" y2="680" />
+    <line x1="320" y1="0" x2="320" y2="800" />
+    <line x1="640" y1="0" x2="640" y2="800" />
+    <line x1="960" y1="0" x2="960" y2="800" />
+  </g>
+
+  <!-- ======================================================== -->
+  <!-- 1. TOP NAVBAR                                            -->
+  <!-- ======================================================== -->
+  <g transform="translate(36, 20)">
+    <rect width="1208" height="66" rx="14" fill="url(#headerGrad)" stroke="#22304d" stroke-width="1.2" filter="url(#cardShadow)" />
+
+    <!-- Brand Logo: ShopSphere -->
+    <g transform="translate(24, 15)">
+      <!-- Gradient Logo Icon (Sphere / Shopping Bag) -->
+      <rect width="36" height="36" rx="10" fill="url(#mintGrad)" />
+      <path d="M12 14v-2a6 6 0 0 1 12 0v2m-9 0h18l-1.5 14h-15z" fill="none" stroke="#0a0d18" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(3, 3) scale(0.85)" />
+      
+      <!-- Brand Name -->
+      <text x="46" y="24" fill="#ffffff" font-size="19" font-weight="800" class="sans" letter-spacing="-0.3">
+        Shop<tspan fill="#16f2b3">Sphere</tspan>
+      </text>
+      <text x="145" y="15" fill="#ff4d6d" font-size="9" font-weight="700" class="mono">PRO</text>
+    </g>
+
+    <!-- Search Bar with Shortcut -->
+    <g transform="translate(230, 13)">
+      <rect width="420" height="40" rx="20" fill="#0b1120" stroke="#1f2c47" stroke-width="1" />
+      <!-- Search Magnifier Icon -->
+      <g transform="translate(14, 12)" stroke="#64748b" stroke-width="2" fill="none" stroke-linecap="round">
+        <circle cx="6" cy="6" r="5" />
+        <line x1="10" y1="10" x2="14" y2="14" />
+      </g>
+      <text x="38" y="24" fill="#8892b0" font-size="12" class="sans">Search 10,000+ developer gear, gadgets, hardware...</text>
+      <!-- Command + K Badge -->
+      <rect x="360" y="9" width="46" height="22" rx="6" fill="#162238" stroke="#253555" stroke-width="1" />
+      <text x="383" y="23" fill="#8892b0" font-size="10" font-weight="600" text-anchor="middle" class="mono">⌘K</text>
+    </g>
+
+    <!-- Center Navigation Links -->
+    <g transform="translate(680, 26)">
+      <text x="0" y="12" fill="#16f2b3" font-size="13" font-weight="600" class="sans">Explore</text>
+      <text x="70" y="12" fill="#d3d8e8" font-size="13" font-weight="500" class="sans">Categories ▾</text>
+      <text x="175" y="12" fill="#ff758f" font-size="13" font-weight="600" class="sans">Deals 🔥</text>
+      <text x="245" y="12" fill="#d3d8e8" font-size="13" font-weight="500" class="sans">New Arrivals</text>
+    </g>
+
+    <!-- Right Header Actions (Cart, Wishlist, User) -->
+    <g transform="translate(1020, 13)">
+      <!-- Wishlist Heart -->
+      <g transform="translate(0, 0)">
+        <rect width="40" height="40" rx="10" fill="#131d33" stroke="#202e4d" stroke-width="1" />
+        <path d="M12 6C9.5 3.5 5.5 4 4 7c-2 4 2 8 8 12 6-4 10-8 8-12-1.5-3-5.5-3.5-8-1z" fill="none" stroke="#d3d8e8" stroke-width="1.8" transform="translate(8, 7) scale(0.85)" />
+      </g>
+
+      <!-- Cart Button with Emerald Glow & Item Badge -->
+      <g transform="translate(50, 0)">
+        <rect width="118" height="40" rx="20" fill="url(#mintGrad)" filter="url(#glowMint)" />
+        <!-- Cart Icon -->
+        <g transform="translate(12, 11)" stroke="#0a0d18" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="14" r="1.5" />
+          <circle cx="14" cy="14" r="1.5" />
+          <path d="M1 1h3l2 9h9l2-6H5" />
+        </g>
+        <text x="38" y="24" fill="#0a0d18" font-size="12" font-weight="800" class="sans">Cart (3)</text>
+        <rect x="85" y="8" width="24" height="24" rx="12" fill="#0a0d18" />
+        <text x="97" y="23" fill="#16f2b3" font-size="9" font-weight="700" text-anchor="middle" class="mono">$387</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ======================================================== -->
+  <!-- 2. HERO FEATURED PROMO BANNER                            -->
+  <!-- ======================================================== -->
+  <g transform="translate(36, 102)">
+    <rect width="1208" height="218" rx="18" fill="url(#heroBannerGrad)" stroke="#223455" stroke-width="1.2" filter="url(#cardShadow)" />
+    
+    <!-- Decorative Subtle Radial Accents inside Banner -->
+    <circle cx="1050" cy="110" r="130" fill="#16f2b3" opacity="0.08" />
+    <circle cx="200" cy="180" r="100" fill="#ff4d6d" opacity="0.08" />
+
+    <!-- Left Content -->
+    <g transform="translate(40, 26)">
+      <!-- Promo Badge Pill -->
+      <rect width="210" height="26" rx="13" fill="#ff4d6d" fill-opacity="0.15" stroke="#ff4d6d" stroke-width="1" />
+      <circle cx="14" cy="13" r="4" fill="#ff4d6d" />
+      <text x="26" y="17" fill="#ff758f" font-size="10.5" font-weight="700" class="mono" letter-spacing="0.5">
+        ⚡ SPRING DEV GEAR DROP
+      </text>
+
+      <!-- Main Headline -->
+      <text x="0" y="66" fill="#ffffff" font-size="28" font-weight="900" class="sans" letter-spacing="-0.5">
+        Upgrade Your Workspace Engineering Setup
+      </text>
+
+      <!-- Subtitle Description -->
+      <text x="0" y="96" fill="#94a3b8" font-size="13.5" class="sans">
+        Headless Next.js 14 storefront featuring instant search, Stripe 1-click checkout, and sub-second page delivery.
+      </text>
+
+      <!-- CTA Buttons & Tech Badges -->
+      <g transform="translate(0, 118)">
+        <!-- Primary Action Button -->
+        <rect width="154" height="40" rx="20" fill="url(#mintGrad)" filter="url(#glowMint)" />
+        <text x="77" y="24" fill="#0a0d18" font-size="12.5" font-weight="800" text-anchor="middle" class="sans">Shop Collection ↗</text>
+
+        <!-- Secondary Outline Button -->
+        <rect x="168" width="136" height="40" rx="20" fill="#131e33" stroke="#253555" stroke-width="1" />
+        <text x="236" y="24" fill="#ffffff" font-size="12" font-weight="600" text-anchor="middle" class="sans">Explore Lookbook</text>
+
+        <!-- Trust Badges -->
+        <g transform="translate(325, 12)">
+          <text x="0" y="12" fill="#16f2b3" font-size="11" font-weight="600" class="mono">✓ 1-Day Express Shipping</text>
+          <text x="175" y="12" fill="#b249f8" font-size="11" font-weight="600" class="mono">✓ Stripe PCI-DSS Level 1</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Right Graphic Element: Minimal Modern Showcase Preview -->
+    <g transform="translate(930, 24)">
+      <!-- Background Glass Card -->
+      <rect width="240" height="170" rx="14" fill="#0e172a" fill-opacity="0.8" stroke="#1f2d47" stroke-width="1.2" />
+
+      <!-- Simulated Floating Product: Audio Pro -->
+      <circle cx="120" cy="72" r="44" fill="url(#purpleGrad)" opacity="0.25" />
+      <g transform="translate(96, 48)" stroke="#16f2b3" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 14v-4a12 12 0 0 1 24 0v4" />
+        <rect x="0" y="14" width="7" height="14" rx="3.5" fill="#16f2b3" />
+        <rect x="25" y="14" width="7" height="14" rx="3.5" fill="#16f2b3" />
+      </g>
+
+      <!-- Floating Deal Tag -->
+      <rect x="18" y="18" width="74" height="22" rx="6" fill="#ff4d6d" />
+      <text x="55" y="32" fill="#ffffff" font-size="10" font-weight="800" text-anchor="middle" class="mono">-35% OFF</text>
+
+      <text x="120" y="132" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle" class="sans">DevNoise Pro ANC</text>
+      <text x="120" y="152" fill="#16f2b3" font-size="13" font-weight="800" text-anchor="middle" class="mono">$149.00 <tspan fill="#64748b" font-weight="500" font-size="11" text-decoration="line-through">$229.00</tspan></text>
+    </g>
+  </g>
+
+  <!-- ======================================================== -->
+  <!-- 3. SECTION HEADER & FILTER PILLS                         -->
+  <!-- ======================================================== -->
+  <g transform="translate(36, 336)">
+    <!-- Section Title -->
+    <text x="0" y="24" fill="#ffffff" font-size="19" font-weight="800" class="sans" letter-spacing="-0.3">
+      Featured Tech & Workspace Essentials
+    </text>
+    <text x="375" y="23" fill="#8892b0" font-size="12" class="sans">
+      (Showing 1–3 of 84 verified items)
+    </text>
+
+    <!-- Filter Pills (All, Keyboards, Audio, Desks) -->
+    <g transform="translate(730, 4)">
+      <!-- Tab 1: All (Active) -->
+      <rect width="66" height="28" rx="14" fill="#16f2b3" />
+      <text x="33" y="18" fill="#0a0d18" font-size="11" font-weight="800" text-anchor="middle" class="mono">ALL (84)</text>
+
+      <!-- Tab 2: Keyboards -->
+      <rect x="76" width="100" height="28" rx="14" fill="#11182c" stroke="#22304d" stroke-width="1" />
+      <text x="126" y="18" fill="#d3d8e8" font-size="11" font-weight="600" text-anchor="middle" class="sans">Keyboards</text>
+
+      <!-- Tab 3: Audio -->
+      <rect x="186" width="78" height="28" rx="14" fill="#11182c" stroke="#22304d" stroke-width="1" />
+      <text x="225" y="18" fill="#d3d8e8" font-size="11" font-weight="600" text-anchor="middle" class="sans">Audio</text>
+
+      <!-- Tab 4: Displays -->
+      <rect x="274" width="88" height="28" rx="14" fill="#11182c" stroke="#22304d" stroke-width="1" />
+      <text x="318" y="18" fill="#d3d8e8" font-size="11" font-weight="600" text-anchor="middle" class="sans">Displays</text>
+
+      <!-- Tab 5: Desk Setup -->
+      <rect x="372" width="102" height="28" rx="14" fill="#11182c" stroke="#22304d" stroke-width="1" />
+      <text x="423" y="18" fill="#d3d8e8" font-size="11" font-weight="600" text-anchor="middle" class="sans">Desk Setup</text>
+    </g>
+  </g>
+
+  <!-- ======================================================== -->
+  <!-- 4. THREE BESPOKE PRODUCT CARDS                           -->
+  <!-- ======================================================== -->
+
+  <!-- ─── CARD 1: Wireless 75% Mechanical Keyboard ─── -->
+  <g transform="translate(36, 380)">
+    <rect width="386" height="392" rx="16" fill="url(#cardGrad)" stroke="#1f2c47" stroke-width="1.2" filter="url(#cardShadow)" />
+    
+    <!-- Thumbnail Canvas Area -->
+    <g transform="translate(14, 14)">
+      <rect width="358" height="196" rx="12" fill="url(#prodThumbGrad1)" stroke="#22324f" stroke-width="1" />
+      
+      <!-- Visual Illustration: Mechanical Keyboard -->
+      <g transform="translate(59, 44)">
+        <!-- Keyboard Base Chassis -->
+        <rect width="240" height="106" rx="10" fill="#0b0f19" stroke="#16f2b3" stroke-width="1.5" />
+        <!-- Key Rows Layout (Simplified Tech Grid) -->
+        <g fill="#1b253b" rx="2">
+          <!-- Row 1: Function Keys -->
+          <rect x="10" y="10" width="18" height="12" rx="2" fill="#ff4d6d" />
+          <rect x="32" y="10" width="18" height="12" rx="2" />
+          <rect x="54" y="10" width="18" height="12" rx="2" />
+          <rect x="76" y="10" width="18" height="12" rx="2" />
+          <rect x="102" y="10" width="18" height="12" rx="2" />
+          <rect x="124" y="10" width="18" height="12" rx="2" />
+          <rect x="146" y="10" width="18" height="12" rx="2" />
+          <rect x="168" y="10" width="18" height="12" rx="2" />
+          <rect x="194" y="10" width="18" height="12" rx="2" fill="#16f2b3" />
+          <rect x="216" y="10" width="14" height="12" rx="2" fill="#b249f8" />
+          <!-- Row 2: Numbers -->
+          <rect x="10" y="28" width="16" height="14" rx="2" />
+          <rect x="30" y="28" width="16" height="14" rx="2" />
+          <rect x="50" y="28" width="16" height="14" rx="2" />
+          <rect x="70" y="28" width="16" height="14" rx="2" />
+          <rect x="90" y="28" width="16" height="14" rx="2" />
+          <rect x="110" y="28" width="16" height="14" rx="2" />
+          <rect x="130" y="28" width="16" height="14" rx="2" />
+          <rect x="150" y="28" width="16" height="14" rx="2" />
+          <rect x="170" y="28" width="16" height="14" rx="2" />
+          <rect x="190" y="28" width="40" height="14" rx="2" fill="#253555" />
+          <!-- Row 3: Alpha QWERTY -->
+          <rect x="10" y="47" width="22" height="14" rx="2" fill="#253555" />
+          <rect x="36" y="47" width="16" height="14" rx="2" />
+          <rect x="56" y="47" width="16" height="14" rx="2" />
+          <rect x="76" y="47" width="16" height="14" rx="2" />
+          <rect x="96" y="47" width="16" height="14" rx="2" fill="#16f2b3" fill-opacity="0.3" stroke="#16f2b3" stroke-width="0.8" />
+          <rect x="116" y="47" width="16" height="14" rx="2" />
+          <rect x="136" y="47" width="16" height="14" rx="2" />
+          <rect x="156" y="47" width="16" height="14" rx="2" />
+          <rect x="176" y="47" width="16" height="14" rx="2" />
+          <rect x="196" y="47" width="34" height="14" rx="2" />
+          <!-- Row 4: Spacebar & Modifiers -->
+          <rect x="10" y="66" width="28" height="14" rx="2" fill="#253555" />
+          <rect x="42" y="66" width="20" height="14" rx="2" />
+          <rect x="66" y="66" width="108" height="14" rx="3" fill="#2d3f66" stroke="#16f2b3" stroke-width="0.8" />
+          <rect x="178" y="66" width="20" height="14" rx="2" />
+          <rect x="202" y="66" width="28" height="14" rx="2" fill="#ff4d6d" />
+          <!-- Row 5: Arrows -->
+          <rect x="180" y="86" width="14" height="10" rx="1.5" />
+          <rect x="198" y="86" width="14" height="10" rx="1.5" fill="#16f2b3" />
+          <rect x="216" y="86" width="14" height="10" rx="1.5" />
+        </g>
+      </g>
+
+      <!-- Badge Pill -->
+      <rect x="12" y="12" width="94" height="22" rx="6" fill="#16f2b3" />
+      <text x="59" y="26" fill="#0a0d18" font-size="10" font-weight="800" text-anchor="middle" class="mono">BESTSELLER</text>
+      <!-- Heart Wishlist -->
+      <circle cx="334" cy="22" r="14" fill="#0f172a" stroke="#253555" stroke-width="1" />
+      <path d="M6 3C4.5 1.5 2 2 1 3.5c-1 2 1 4 5 7 4-3 6-5 5-7-1-1.5-3.5-2-5-.5z" fill="#ff4d6d" transform="translate(328, 17) scale(0.9)" />
+    </g>
+
+    <!-- Product Meta Details -->
+    <g transform="translate(20, 226)">
+      <!-- Rating & Reviews -->
+      <text x="0" y="14" fill="#f59e0b" font-size="11" font-weight="700" class="mono">★★★★★ <tspan fill="#ffffff" font-weight="700">4.9</tspan> <tspan fill="#64748b">(1,248)</tspan></text>
+      <text x="346" y="14" fill="#16f2b3" font-size="10.5" font-weight="700" text-anchor="end" class="mono">IN STOCK</text>
+
+      <!-- Product Title -->
+      <text x="0" y="38" fill="#ffffff" font-size="16" font-weight="800" class="sans">
+        AeroType Q1 Pro Wireless (75%)
+      </text>
+
+      <!-- Specifications Chips -->
+      <g transform="translate(0, 52)">
+        <rect width="88" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="44" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">CNC Aluminum</text>
+
+        <rect x="94" width="74" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="131" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">Hot-Swap</text>
+
+        <rect x="174" width="76" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="212" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">Bluetooth 5.3</text>
+      </g>
+
+      <!-- Price & Add to Cart -->
+      <g transform="translate(0, 96)">
+        <text x="0" y="24" fill="#ffffff" font-size="22" font-weight="900" class="mono">
+          $179.00
+        </text>
+        <text x="96" y="22" fill="#64748b" font-size="13" text-decoration="line-through" class="mono">
+          $219.00
+        </text>
+
+        <!-- Add Button -->
+        <g transform="translate(210, 0)">
+          <rect width="136" height="38" rx="19" fill="url(#mintGrad)" filter="url(#glowMint)" />
+          <text x="68" y="23" fill="#0a0d18" font-size="12" font-weight="800" text-anchor="middle" class="sans">+ Add to Cart</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ─── CARD 2: Active Noise Cancelling Headphones ─── -->
+  <g transform="translate(446, 380)">
+    <rect width="386" height="392" rx="16" fill="url(#cardGrad)" stroke="#1f2c47" stroke-width="1.2" filter="url(#cardShadow)" />
+    
+    <!-- Thumbnail Canvas Area -->
+    <g transform="translate(14, 14)">
+      <rect width="358" height="196" rx="12" fill="url(#prodThumbGrad2)" stroke="#2f2048" stroke-width="1" />
+      
+      <!-- Visual Illustration: High-End Studio Headphones -->
+      <g transform="translate(99, 28)">
+        <!-- Headband Arc -->
+        <path d="M20 70 A 60 55 0 0 1 140 70" fill="none" stroke="#b249f8" stroke-width="8" stroke-linecap="round" />
+        <path d="M25 68 A 55 50 0 0 1 135 68" fill="none" stroke="#ff758f" stroke-width="3" stroke-linecap="round" />
+        
+        <!-- Left Ear Cup -->
+        <g transform="translate(0, 60)">
+          <rect width="30" height="54" rx="14" fill="#0b0f19" stroke="#b249f8" stroke-width="2.5" />
+          <rect x="5" y="8" width="10" height="38" rx="5" fill="#b249f8" fill-opacity="0.4" />
+        </g>
+
+        <!-- Right Ear Cup -->
+        <g transform="translate(130, 60)">
+          <rect width="30" height="54" rx="14" fill="#0b0f19" stroke="#b249f8" stroke-width="2.5" />
+          <rect x="15" y="8" width="10" height="38" rx="5" fill="#b249f8" fill-opacity="0.4" />
+        </g>
+
+        <!-- Soundwave / Frequency EQ Graphic -->
+        <g transform="translate(42, 85)" fill="#16f2b3">
+          <rect x="0" y="6" width="3" height="14" rx="1.5" />
+          <rect x="7" y="2" width="3" height="22" rx="1.5" />
+          <rect x="14" y="8" width="3" height="10" rx="1.5" />
+          <rect x="21" y="0" width="3" height="26" rx="1.5" fill="#ff4d6d" />
+          <rect x="28" y="5" width="3" height="16" rx="1.5" />
+          <rect x="35" y="10" width="3" height="8" rx="1.5" />
+          <rect x="42" y="2" width="3" height="22" rx="1.5" />
+          <rect x="49" y="7" width="3" height="12" rx="1.5" />
+          <rect x="56" y="9" width="3" height="8" rx="1.5" />
+          <rect x="63" y="4" width="3" height="18" rx="1.5" />
+          <rect x="70" y="8" width="3" height="10" rx="1.5" />
+        </g>
+      </g>
+
+      <!-- Badge Pill -->
+      <rect x="12" y="12" width="98" height="22" rx="6" fill="#b249f8" />
+      <text x="61" y="26" fill="#ffffff" font-size="10" font-weight="800" text-anchor="middle" class="mono">HOT NEW DROP</text>
+      <!-- Heart Wishlist -->
+      <circle cx="334" cy="22" r="14" fill="#0f172a" stroke="#253555" stroke-width="1" />
+      <path d="M6 3C4.5 1.5 2 2 1 3.5c-1 2 1 4 5 7 4-3 6-5 5-7-1-1.5-3.5-2-5-.5z" fill="#ff4d6d" transform="translate(328, 17) scale(0.9)" />
+    </g>
+
+    <!-- Product Meta Details -->
+    <g transform="translate(20, 226)">
+      <!-- Rating & Reviews -->
+      <text x="0" y="14" fill="#f59e0b" font-size="11" font-weight="700" class="mono">★★★★★ <tspan fill="#ffffff" font-weight="700">5.0</tspan> <tspan fill="#64748b">(840)</tspan></text>
+      <text x="346" y="14" fill="#ff758f" font-size="10.5" font-weight="700" text-anchor="end" class="mono">FEW LEFT (4)</text>
+
+      <!-- Product Title -->
+      <text x="0" y="38" fill="#ffffff" font-size="16" font-weight="800" class="sans">
+        SonicShield Master ANC Studio
+      </text>
+
+      <!-- Specifications Chips -->
+      <g transform="translate(0, 52)">
+        <rect width="94" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="47" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">Hybrid -42dB ANC</text>
+
+        <rect x="100" width="76" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="138" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">50h Battery</text>
+
+        <rect x="182" width="78" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="221" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">LDAC Hi-Res</text>
+      </g>
+
+      <!-- Price & Add to Cart -->
+      <g transform="translate(0, 96)">
+        <text x="0" y="24" fill="#ffffff" font-size="22" font-weight="900" class="mono">
+          $199.00
+        </text>
+        <text x="96" y="22" fill="#64748b" font-size="13" text-decoration="line-through" class="mono">
+          $249.00
+        </text>
+
+        <!-- Add Button -->
+        <g transform="translate(210, 0)">
+          <rect width="136" height="38" rx="19" fill="url(#mintGrad)" filter="url(#glowMint)" />
+          <text x="68" y="23" fill="#0a0d18" font-size="12" font-weight="800" text-anchor="middle" class="sans">+ Add to Cart</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ─── CARD 3: Ultrawide Monitor & Desk Mount ─── -->
+  <g transform="translate(856, 380)">
+    <rect width="388" height="392" rx="16" fill="url(#cardGrad)" stroke="#1f2c47" stroke-width="1.2" filter="url(#cardShadow)" />
+    
+    <!-- Thumbnail Canvas Area -->
+    <g transform="translate(14, 14)">
+      <rect width="360" height="196" rx="12" fill="url(#prodThumbGrad3)" stroke="#1b3833" stroke-width="1" />
+      
+      <!-- Visual Illustration: Ultrawide Curved Display -->
+      <g transform="translate(50, 36)">
+        <!-- Monitor Display Stand -->
+        <rect x="120" y="98" width="20" height="32" rx="2" fill="#23354b" />
+        <rect x="90" y="126" width="80" height="6" rx="3" fill="#16f2b3" />
+        
+        <!-- Curved Bezel -->
+        <rect width="260" height="100" rx="8" fill="#080e18" stroke="#16f2b3" stroke-width="1.6" />
+        
+        <!-- Screen Content (IDE Code Editor with Syntax Highlights) -->
+        <rect x="6" y="6" width="248" height="88" rx="5" fill="#0b1322" />
+        <!-- Window Dots -->
+        <circle cx="16" cy="14" r="2.5" fill="#ff4d6d" />
+        <circle cx="24" cy="14" r="2.5" fill="#f59e0b" />
+        <circle cx="32" cy="14" r="2.5" fill="#16f2b3" />
+        
+        <!-- Code Lines -->
+        <g fill="#16f2b3" opacity="0.8">
+          <rect x="14" y="24" width="48" height="5" rx="2.5" fill="#ff758f" />
+          <rect x="66" y="24" width="36" height="5" rx="2.5" />
+          <rect x="106" y="24" width="60" height="5" rx="2.5" fill="#b249f8" />
+          
+          <rect x="22" y="34" width="80" height="4.5" rx="2" fill="#64748b" />
+          <rect x="106" y="34" width="44" height="4.5" rx="2" />
+          
+          <rect x="22" y="43" width="56" height="4.5" rx="2" fill="#00d2ff" />
+          <rect x="82" y="43" width="70" height="4.5" rx="2" fill="#ff758f" />
+          
+          <rect x="22" y="52" width="110" height="4.5" rx="2" fill="#16f2b3" />
+          <rect x="136" y="52" width="40" height="4.5" rx="2" fill="#f59e0b" />
+          
+          <rect x="14" y="62" width="30" height="5" rx="2.5" fill="#ff758f" />
+        </g>
+        <!-- Mini Chart on right side of monitor -->
+        <path d="M190 70 L 205 52 L 220 58 L 235 40" fill="none" stroke="#16f2b3" stroke-width="2" stroke-linecap="round" />
+      </g>
+
+      <!-- Badge Pill -->
+      <rect x="12" y="12" width="86" height="22" rx="6" fill="#0ea5e9" />
+      <text x="55" y="26" fill="#ffffff" font-size="10" font-weight="800" text-anchor="middle" class="mono">STAFF PICK</text>
+      <!-- Heart Wishlist -->
+      <circle cx="336" cy="22" r="14" fill="#0f172a" stroke="#253555" stroke-width="1" />
+      <path d="M6 3C4.5 1.5 2 2 1 3.5c-1 2 1 4 5 7 4-3 6-5 5-7-1-1.5-3.5-2-5-.5z" fill="#ff4d6d" transform="translate(330, 17) scale(0.9)" />
+    </g>
+
+    <!-- Product Meta Details -->
+    <g transform="translate(20, 226)">
+      <!-- Rating & Reviews -->
+      <text x="0" y="14" fill="#f59e0b" font-size="11" font-weight="700" class="mono">★★★★★ <tspan fill="#ffffff" font-weight="700">4.8</tspan> <tspan fill="#64748b">(612)</tspan></text>
+      <text x="348" y="14" fill="#16f2b3" font-size="10.5" font-weight="700" text-anchor="end" class="mono">FREE SHIPPING</text>
+
+      <!-- Product Title -->
+      <text x="0" y="38" fill="#ffffff" font-size="16" font-weight="800" class="sans">
+        Horizon 34" Curved OLED (175Hz)
+      </text>
+
+      <!-- Specifications Chips -->
+      <g transform="translate(0, 52)">
+        <rect width="90" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="45" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">0.03ms GtG</text>
+
+        <rect x="96" width="76" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="134" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">90W USB-C</text>
+
+        <rect x="178" width="78" height="20" rx="4" fill="#10182c" stroke="#22304d" stroke-width="0.8" />
+        <text x="217" y="14" fill="#8892b0" font-size="9.5" text-anchor="middle" class="mono">99% DCI-P3</text>
+      </g>
+
+      <!-- Price & Add to Cart -->
+      <g transform="translate(0, 96)">
+        <text x="0" y="24" fill="#ffffff" font-size="22" font-weight="900" class="mono">
+          $489.00
+        </text>
+        <text x="96" y="22" fill="#64748b" font-size="13" text-decoration="line-through" class="mono">
+          $599.00
+        </text>
+
+        <!-- Add Button -->
+        <g transform="translate(212, 0)">
+          <rect width="136" height="38" rx="19" fill="url(#mintGrad)" filter="url(#glowMint)" />
+          <text x="68" y="23" fill="#0a0d18" font-size="12" font-weight="800" text-anchor="middle" class="sans">+ Add to Cart</text>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ======================================================== -->
+  <!-- 5. FLOATING STRIPE CHECKOUT MODAL PILL                   -->
+  <!-- ======================================================== -->
+  <g transform="translate(860, 664)" filter="url(#cardShadow)">
+    <rect width="384" height="106" rx="16" fill="#0b1122" stroke="#16f2b3" stroke-width="1.4" />
+    
+    <g transform="translate(18, 18)">
+      <!-- Verified Badge Icon -->
+      <circle cx="16" cy="16" r="16" fill="#16f2b3" fill-opacity="0.15" />
+      <g transform="translate(8, 8)" stroke="#16f2b3" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 4L5 8v6c0 5 7 8 7 8s7-3 7-8V8l-7-4z" />
+        <path d="M9 12l2 2 4-4" />
+      </g>
+
+      <!-- Text Details -->
+      <text x="44" y="14" fill="#ffffff" font-size="13" font-weight="800" class="sans">
+        Stripe 1-Click Pay Ready
+      </text>
+      <text x="44" y="32" fill="#8892b0" font-size="11" class="sans">
+        Cart Subtotal: <tspan fill="#16f2b3" font-weight="700" class="mono">$387.00</tspan> • 256-bit SSL Encrypted
+      </text>
+
+      <!-- Express Checkout Button -->
+      <g transform="translate(44, 42)">
+        <rect width="160" height="26" rx="13" fill="#635bff" />
+        <text x="80" y="17" fill="#ffffff" font-size="10.5" font-weight="800" text-anchor="middle" class="sans">
+          Pay with <tspan font-weight="900">stripe</tspan> ➔
+        </text>
+
+        <rect x="170" width="138" height="26" rx="13" fill="#162238" stroke="#253555" stroke-width="1" />
+        <text x="239" y="17" fill="#16f2b3" font-size="10" font-weight="700" text-anchor="middle" class="mono">
+          ✓ In-Stock Ready
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
