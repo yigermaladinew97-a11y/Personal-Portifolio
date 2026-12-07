@@ -54,17 +54,6 @@ export default function Hero() {
       <div className="grid w-full gap-10 md:grid-cols-2 md:gap-6 lg:gap-12">
         {/* ─── Left Column: Introduction & Call-to-Actions ─── */}
         <div className="flex flex-col justify-center">
-          {/* Availability Status Badge */}
-          <div className="mb-4 inline-flex items-center gap-2 self-start rounded-full border border-[#16f2b3]/20 bg-[#16f2b3]/5 px-4 py-1.5">
-            <span className="relative flex size-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#16f2b3] opacity-75" />
-              <span className="relative inline-flex size-2 rounded-full bg-[#16f2b3]" />
-            </span>
-            <span className="font-mono text-xs text-[#16f2b3]">
-              {personalData.greeting}
-            </span>
-          </div>
-
           <h3 className="font-mono text-lg text-[#d3d8e8] md:text-xl">
             Hello, I'm
           </h3>
